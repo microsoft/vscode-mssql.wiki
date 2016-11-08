@@ -44,14 +44,14 @@ To make a connection to SQL Server, Azure SQL Databases or Data Warehouse, you n
 
     If you want to use editor to manually create a connection profile or edit existing connection profiles, see [manage connection profiles wiki page](ManageConnectionProfiles.md). Knowing this way can be handy if you want to copy an existing connection profile, paste then edit it to create multiple connection profiles or to define advanced connection properties.
 
-## Step 4. Connect!
+### Step 4. Connect!
 * Press ```F1``` then type ```sqlcon``` or use ```cmd+shift+c``` shortcut to run ```MS SQL: Connect``` command. 
 * Then select the connection profile ```mssqlTutorial``` and press ```enter```. 
 * Check if the connection was successful. You can view the connection status on the status bar.
 
     [image connection status] 
 
-## Step 5. Write T-SQL script
+### Step 5. Write T-SQL script
 * In the editor, type ```sql```. It will show the list of T-SQL snippets. Keep typing in ```sqlcreate``` and select ```sqlCreateDatabase```.
     [image for snippet]
 * Type a database name in the snippet generated script in the editor, let's use ```ClinicDB``` for this tutorial. It will look like:
