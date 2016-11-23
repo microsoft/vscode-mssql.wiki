@@ -1,4 +1,3 @@
-# Testing & Debugging
 How to debug the extension and its components is covered below. This doc is a work-in-progress, please update as needed.
 
 As discussed in [Architecture](architecture), the extension is split into a few separate parts (core extension, backing service, 
