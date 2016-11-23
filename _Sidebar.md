@@ -5,7 +5,7 @@
 * [Customize extension options](customize-options)
 * [Contributing](contributing)
   * [Architecture](architecture)
-  * [Testing](testing)
+  * [Testing & Debugging](testing-and-debugging)
   * [Code Coverage](code-coverage)
 * [Usage reporting](usage-reporting)
 * [OpenSSL configuration (Mac Only)](https://github.com/Microsoft/vscode-mssql/wiki/OpenSSL-Configuration)
