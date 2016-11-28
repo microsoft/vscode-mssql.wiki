@@ -16,10 +16,10 @@ Interested in contributing to the mssql project? There are plenty of ways to con
 
 **Linux**: Install [using package manager](https://nodejs.org/en/download/package-manager/)
 
-From a terminal ensure at least node 5.4.1 and npm 3:
+From a terminal ensure at least node 6.3.1 and npm 3:
 ```bash
 $ node -v && npm -v
-v5.9.0
+v6.3.1
 3.8.2
 ```
 **Note**: To get npm version 3.8.2, you may need to update npm after installing node.  To do that:
@@ -28,9 +28,9 @@ v5.9.0
 ```
 
 ### Gulp
-Install gulp
+Install gulp command line tools. The latest version (3.9.1) may cause problems so version 1.2.2 is recommended.
 ```bash
-[sudo] npm install gulp -g
+[sudo] npm install gulpjs/gulp-cli -g
 ```
 From the root of the repo, install all of the build dependencies:
 ```bash
