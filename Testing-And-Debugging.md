@@ -56,19 +56,28 @@ To step through, you need to:
 ### Making changes while debugging
 Changes can be make inside the browser or in VS Code. To see the changes, reload the web page and interact with the view
   * You can even change the backing source code and reload to see changes for a quick debug loop. Do remember that you'll be debugging
-  TypeScript so you might need to change the contents in a `.js` file in the `out` directory, or run `gulp html:compile-src` to update just the
-  sourcez code.
+  TypeScript so you might need to change the contents in a `.js` file in the `out` directory, or run `gulp html:compile-src` to update just the source code.
 
 ### Launching the extension & capturing the URL
 
 ## Debugging SQL Tools Service code
 The [SQL Tools Service](https://github.com/Microsoft/sqltoolsservice) is the backing application use to handle most requests
 (e.g. Connection, Intellisense, Query Execution & Results processing). For anything more than simple extension-side changes, you
-may need to start testing this project. 
+may need to start testing this project. We recommend you primarily debug this by launching relevant unit tests and stepping through the code from them, since this is by far the simplest method. If it's an integration issue you might need to debug both the mssql extension and the sqltoolsservice at once - the instructions below cover this scenario, but please consider just writing a unit test for your new scenarios.
 
-To debug, you need to:
-* Checkout the project from Git, restore & build it using `dotnet restore` and `dotnet run`
-* Copy the resulting code
+To debug, you need to
+* Build your own service and copy to the extension:
+  * Follow the instructions at https://github.com/Microsoft/sqltoolsservice/wiki to build the source code for the extension. 
+  * Copy the contents of the `<root>/bin/debug/netcoreapp1.0/<OSVersion>` folder.
+  * Paste these contents into the MSSQL Extensions's `sqltoolsservice/<version>/<OSVersion>` folder.
+    * Note: these are a subset of the DLLs used in the application. However since your dependencies should be the same, this is mostly fine. In the small set of cases where you are making bigger changes, with new SMO dependencies, you'll need to run `dotnet publish`, copy the contents of the publish folder instead, and then copy over the .pdb files to aid in debugging
+* Launch the mssql extension in debug mode, then attach to the backing service
+  * You should have 1 VSCode open with the vscode-mssql extension code ready for launch, and another VSCode or Visual Studio instance with the sqltoolsservice code ready to be debugged. We will first launch the extension, then attach the sqltoolsservice instance to the backing executable.
+  * Go to the debug tab in VSCode and click `Launch Extension` to launch an instance of VSCode with the extension ready for use
+  * Launch  and activate the extension by opening a SQL file. This will in turn launch our Microsoft.SqlTools.ServiceLayer.exe application
+  * Find the PID of the process by opening Task Manager (Windows), Activity Monitor (macOS), etc. and 
+  * In the other VSCode/Visual Studio instance with the sqltoolsservice code, Go to `Debug -> Attach to Process` and select the application, or for VSCode choose PID for the `Microsoft.SqlTools.ServiceLayer.exe` application
+  * Set breakpoints as desired, and run VSCode scenarios. You should see your breakpoints getting hit as usual
 
 # Testing
 Before committing code we require all tests to pass. There are 3 main sections to the MSSQL plugin, all with separate tests. 
