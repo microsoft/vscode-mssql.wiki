@@ -88,6 +88,8 @@ Before committing code we require all tests to pass. There are 3 main sections t
 Using `gulp test` from the command line will run all tests for the extension and the HTML Results View.
 Note that for VSCode tests to run from a commandline all VSCode instances must be closed. Additionally there is a problem at times when running the html tests can fail if you have a chrome session open. If you have problems with the karma tests close any chrome sessions you have open.
 
+If you continue to have problems with the html tests you can change the single run variable in the karma conf to false, comment out the browsers field and from `gulp html:test`. This will launch the karma server but not launch the browser to run the tests. Then open a chrome session and navigate to the url karma prints in console. This will run the tests.
+
 ### Testing SQL Tools Service code 
 The majority of our code is actually in the [SQL Tools Service](https://github.com/Microsoft/sqltoolsservice) service application.
 This is a .Net Core-based application running on each platform. It has a full set of xUnit tests runnable using `dotnet test` against
