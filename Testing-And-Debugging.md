@@ -86,7 +86,7 @@ Before committing code we require all tests to pass. There are 3 main sections t
 
 ### Testing Extension and UI code
 Using `gulp test` from the command line will run all tests for the extension and the HTML Results View.
-Note that for VSCode tests to run from a commandline all VSCode instances must be closed.
+Note that for VSCode tests to run from a commandline all VSCode instances must be closed. Additionally there is a problem at times when running the html tests can fail if you have a chrome session open. If you have problems with the karma tests close any chrome sessions you have open.
 
 ### Testing SQL Tools Service code 
 The majority of our code is actually in the [SQL Tools Service](https://github.com/Microsoft/sqltoolsservice) service application.
