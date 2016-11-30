@@ -7,7 +7,8 @@
 6.	Add new file in folder with .cs extension and open the file.  This will activate the C# extension and install the debugger binaries.
 7.	Create a subdirectory **.vscode** and add a file **launch.json** with the below contents
 
-```{
+```
+{
     "version": "0.2.0",
     "configurations": [        
         {
@@ -20,6 +21,7 @@
     ]
 }
 ```
+
 8.	Switch to debugger viewlet and click Start Debugging button
 9.	Select the Microsoft.SqlTools.ServiceLayer process located in step 2
 10.	**In the first VS Code instance execute the crash repro scenario**
