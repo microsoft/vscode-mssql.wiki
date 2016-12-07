@@ -9,4 +9,4 @@ ln -s /usr/local/opt/openssl/lib/libcrypto.1.0.0.dylib /usr/local/lib/
 ln -s /usr/local/opt/openssl/lib/libssl.1.0.0.dylib /usr/local/lib/
 ```
 
-After running the openssl install steps, restart Visual Studio Code.
+After running the openssl installation steps, restart Visual Studio Code.
