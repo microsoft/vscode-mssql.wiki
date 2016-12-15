@@ -10,3 +10,5 @@ The list contains operating systems that mssql extension is confirmed to work. I
 * Red Hat Enterprise Linux (RHEL)
 * Fedora 23
 * OpenSUSE 13.2
+
+For Linux distros not listed above, it may be possible to run the extension using Offline Installation of a offline vsix for a similar distro, but this is not an officially supported scenario.
