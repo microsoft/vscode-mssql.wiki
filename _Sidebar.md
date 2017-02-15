@@ -4,6 +4,7 @@
 * [Customize keyboard shortcuts](customize-shortcuts)
 * [Customize extension options](customize-options)
 * [Contributing](contributing)
+  * [Localization](localization)
   * [Architecture](architecture)
   * [Testing & Debugging](testing-and-debugging)
   * [Code Coverage](code-coverage)
