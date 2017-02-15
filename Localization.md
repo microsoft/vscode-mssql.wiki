@@ -1,0 +1,1 @@
+To help us localize to new languages or to improve our current translations please visit our Transifex localization repository (coming soon). 
