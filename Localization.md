@@ -20,7 +20,7 @@ We use [Transifex](https://www.transifex.com) to allow the community to help us 
 * Add reviews, suggestions, or any feedback you may have!
 
 ### Reviewing and voting on translations
-* Review the suggestions and vote on them.  
+* Review the suggestions and vote on them accordingly.  
 
 ### Adding new translation suggestions
 * Click "Add Suggestion" to suggest a new translation.
