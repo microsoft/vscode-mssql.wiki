@@ -7,7 +7,7 @@ We use [Transifex](https://www.transifex.com) to allow the community to help us 
 
 ### Requesting Access
 * Go to [VSCode-MSSql](https://www.transifex.com/microsoft-oss/vscode-mssql/) for extension related translations or to [Sql Tools Service](https://www.transifex.com/microsoft-oss/sqltoolsservice/) for most strings that appear in a results view pane. 
-(If can't find a specific string in one of them, try the other!)
+(If you can't find a specific string in one of them, try the other!)
 * Click on "Join Team"
 * Select the language you want to contribute to.
 * Click the Join button.
