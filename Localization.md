@@ -1,4 +1,4 @@
-### The localization of Visual Studio Code SQL Server extension (vscode-mssql) and SQL Tools API service (sqltoolsservice ) is now open to community feedback and contribution. If you are fluent in one of the following languages- French, Italian, German, Spanish, Simplified or Traditional Chinese, Japanese, Korean, Russian, Brazilian Portuguese, your contribution welcome to contribute. 
+The localization of Visual Studio Code SQL Server extension (vscode-mssql) and SQL Tools API service (sqltoolsservice ) is now open to community feedback and contribution. If you are fluent in one of the following languages- French, Italian, German, Spanish, Simplified or Traditional Chinese, Japanese, Korean, Russian, Brazilian Portuguese, your contribution welcome to contribute. 
 
 # How can I start contributing?
 
