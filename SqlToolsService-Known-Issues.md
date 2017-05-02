@@ -4,6 +4,8 @@ Report issues to [Github Issue Tracker] and let us know any details that will he
 
 ## Known Issues
 
+* The mssql extension is currently not supported on Ubuntu 17.04 since .Net Core 1.0 is not supported on this distro.  We're tracking a fix for this in https://github.com/Microsoft/vscode-mssql/issues/718.
+
 * The mssql extension process may crash due to a bug in the product. It requires to restart VS Code to recover. Before restarting VS Code, please save your files.
 
 * Installation Prerequisites: this extension requires the user to install some components needed by .Net Core applications, since this is used for connectivity to SQL Server.
