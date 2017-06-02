@@ -104,3 +104,8 @@ You can turn on or off specific IntelliSense features using the following settin
 "description": "Should IntelliSense suggestions be lowercase"
 }
 ```
+
+Example to set lower case for the keyword auto-completion
+```json
+"mssql.intelliSense.lowerCaseSuggestions": true
+```
