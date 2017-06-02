@@ -72,3 +72,35 @@ When set to true, keeps the messages pane open default in the results window.
 
 ### Connection settings
 You can find out how to set connection information in your settings [here](https://github.com/Microsoft/vscode-mssql/wiki/manage-connection-profiles#edit-connections-in-the-user-settings-file).
+
+
+### T-SQL IntelliSense settings
+You can turn on or off specific IntelliSense features using the following settings option.
+
+```json
+"mssql.intelliSense.enableIntelliSense": {
+"type": "boolean",
+"default": true,
+"description": "Should IntelliSense be enabled"
+},
+"mssql.intelliSense.enableErrorChecking": {
+"type": "boolean",
+"default": true,
+"description": "Should IntelliSense error checking be enabled"
+},
+"mssql.intelliSense.enableSuggestions": {
+"type": "boolean",
+"default": true,
+"description": "Should IntelliSense suggestions be enabled"
+},
+"mssql.intelliSense.enableQuickInfo": {
+"type": "boolean",
+"default": true,
+"description": "Should IntelliSense quick info be enabled"
+},
+"mssql.intelliSense.lowerCaseSuggestions": {
+"type": "boolean",
+"default": false,
+"description": "Should IntelliSense suggestions be lowercase"
+}
+```
