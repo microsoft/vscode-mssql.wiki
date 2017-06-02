@@ -28,7 +28,7 @@ VS Code itself or through a user preference for the extension.
 > Note that you may override the shortcut for another command. For example, F5 is Launch command in the debugging session. Choose a keybinding with this consideration.
 
 
-## mssql extnsion commands
+## mssql extension commands
 
 `extension.runQuery`
 
