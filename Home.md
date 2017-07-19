@@ -11,6 +11,7 @@ Welcome to **mssql** for Visual Studio Code! An extension for developing Microso
 
 ## Table of Contents
 * [Getting started tutorial](https://docs.microsoft.com/en-us/sql/linux/sql-server-linux-develop-use-vscode)
+* [Enable Integrated Authentication on macOS and Linux using Kerberos](https://github.com/Microsoft/vscode-mssql/wiki/How-to-enable-Integrated-Authentication-on-macOS-and-Linux-using-Kerberos)
 * [Manage connection profiles](manage-connection-profiles)
 * [Customize keyboard shortcuts](customize-shortcuts)
 * [Customize extension options](customize-options)
