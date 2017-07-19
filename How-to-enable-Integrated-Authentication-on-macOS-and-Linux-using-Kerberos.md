@@ -58,7 +58,7 @@ klist
 krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
 ```
 
-## Step 4: Connect in VSCode
+## Step 3: Connect in VSCode
 
 * Create a new connection profile
 
