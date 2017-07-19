@@ -109,7 +109,7 @@ kinit username@DOMAIN.COMPANY.COM
 * Use klist to see the available tickets. If the kinit was successful, you should see a ticket from 
 
 ```bash
-`klist`
+klist
 
 krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
 ```
