@@ -1,28 +1,32 @@
-In order to use Integrated Authentication (aka Windows Authentication) on macOS or Linux you will need to setup a Kerberos ticket linking your current user to a Windows domain account. A summary of key steps are included below.
+In order to use Integrated Authentication (aka Windows Authentication) on macOS or Linux you will need to setup a **Kerberos ticket** linking your current user to a Windows domain account. A summary of key steps are included below.
 
-Setup Kerberos on Mac
-Requirements
+# Pre-requsite: get the Kerberos Domain Controller (KDC) config
 
-Access to a Windows domain-joined machine in order to query your Kerberos Domain Controller
+Find Kerberos KDC (Key Distribution Center) configuration value.
 
-Steps to set up Integrated Authentication
+Run on: Windows PC that is joined to your Active Directory Domain, 
 
-Step 1: Find Kerberos KDC (Key Distribution Center)
+Start `cmd.exe` and run `nltest`.
 
-Run on: Windows, Windows command line
-Action: nltest /dsgetdc:DOMAIN.COMPANY.COM (where “DOMAIN.COMPANY.COM” maps to your domain’s name)
+```
+nltest /dsgetdc:DOMAIN.COMPANY.COM (where “DOMAIN.COMPANY.COM” maps to your domain’s name)
+
 Sample Output
 DC: \\dc-33.domain.company.com
 Address: \\2111:4444:2111:33:1111:ecff:ffff:3333
 ...
 The command completed successfully
-Information to extract The DC name, in this case dc-33.domain.company.com
+```
+Copy the DC name which is the required KDC configuration value, in this case dc-33.domain.company.com
 
-Step 2: Configuring KDC in krb5.conf
+# Setup Kerberos on Mac
 
-Run on: MAC
+## Step 1: Configuring KDC in krb5.conf
 
-Action: Edit the /etc/krb5.conf in an editor of your choice. Configure the following keys
+Action: Edit the `/etc/krb5.conf` in an editor of your choice. Configure the following keys
+
+```bash
+sudo vi /etc/krb5.conf
 
 [libdefaults]
   default_realm = DOMAIN.COMPANY.COM
@@ -31,43 +35,53 @@ Action: Edit the /etc/krb5.conf in an editor of your choice. Configure the follo
 DOMAIN.COMPANY.COM = {
    kdc = dc-33.domain.company.com
 }
+```
+
 Then save the krb5.conf file and exit
 
 Note Domain must be in ALL CAPS
 
-Step 3: Testing the Ticket Granting Ticket retrieval
+## Step 2: Testing the Ticket Granting Ticket retrieval
 
-Run on: Mac
 Action:
-Use the command kinit username@DOMAIN.COMPANY.COM to get a TGT from KDC. You will be prompted for your domain password.
-Use klist to see the available tickets. If the kinit was successful, you should see a ticket from krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
+* Use the command `kinit username@DOMAIN.COMPANY.COM` to get a TGT from KDC. You will be prompted for your domain password.
 
-Step 4: Connect in VSCode
+```bash
+kinit username@DOMAIN.COMPANY.COM
+```
 
-Create a new connection profile
-Choose Integrated as the authentication type
+* Use `klist` to see the available tickets. If the kinit was successful, you should see a ticket. 
+
+```bash
+klist
+
+krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
+```
+
+## Step 4: Connect in VSCode
+
+* Create a new connection profile
+
+* Choose Integrated as the authentication type
+
 If all goes well and the steps above worked, you should be able to connect successfully!
-Setup Kerberos on Linux
-Step 0: Install krb5-user package
 
-Run on: Linux
-Action: apt-get krb5-user
+#Setup Kerberos on Linux
 
-Step 1: Find Kerberos KDC (Key Distribution Center)
+## Step 1: Install krb5-user package
 
-Run on: Windows command line
-Action: nltest /dsgetdc:DOMAIN.COMPANY.COM (where “DOMAIN.COMPANY.COM” maps to your domain’s name)
-Sample Output
-DC: \\dc-33.domain.company.com
-Address: \\2111:4444:2111:33:1111:ecff:ffff:3333
-...
-The command completed successfully
-Information to extract The DC name, in this case co1-red-dc-33.domain.company.com
-Step 2: Configuring KDC in krb5.conf
+Action: `sudo apt-get krb5-user`
 
-Run on: Linux
+```bash 
+sudo apt-get krb5-user
+```
 
-Action: Edit the /etc/krb5.conf in an editor of your choice. Configure the following keys
+## Step 2: Configuring KDC in krb5.conf
+
+Action: Edit the `/etc/krb5.conf` in an editor of your choice. Configure the following keys
+
+```bash
+sudo vi /etc/krb5
 
 [libdefaults]
   default_realm = DOMAIN.COMPANY.COM
@@ -76,18 +90,34 @@ Action: Edit the /etc/krb5.conf in an editor of your choice. Configure the follo
 DOMAIN.COMPANY.COM = {
    kdc = dc-33.domain.company.com
 }
+```
+
 Then save the krb5.conf file and exit
 
 Note Domain must be in ALL CAPS
 
-Step 3: Testing the Ticket Granting Ticket retrieval
+## Step 3: Testing the Ticket Granting Ticket retrieval
 
-Run on: Linux
 Action:
-Use the command kinit username@DOMAIN.COMPANY.COM to get a TGT from KDC. You will be prompted for your domain password.
-Use klist to see the available tickets. If the kinit was successful, you should see a ticket from krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
-Step 4: Connect in VSCode
 
-Create a new connection profile
-Choose Integrated as the authentication type
+* Use the command `kinit username@DOMAIN.COMPANY.COM` to get a TGT from KDC. You will be prompted for your domain password.
+
+```bash
+kinit username@DOMAIN.COMPANY.COM
+```
+
+* Use klist to see the available tickets. If the kinit was successful, you should see a ticket from 
+
+```bash
+`klist`
+
+krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
+```
+
+##Step 4: Connect in VSCode
+
+* Create a new connection profile
+
+* Choose Integrated as the authentication type
+
 If all goes well and the steps above worked, you should be able to connect successfully!
