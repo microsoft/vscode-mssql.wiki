@@ -66,7 +66,7 @@ krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
 
 If all goes well and the steps above worked, you should be able to connect successfully!
 
-#Setup Kerberos on Linux
+# Setup Kerberos on Linux
 
 ## Step 1: Install krb5-user package
 
