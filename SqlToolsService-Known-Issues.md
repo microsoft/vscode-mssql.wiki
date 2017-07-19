@@ -4,13 +4,11 @@ Report issues to [Github Issue Tracker] and let us know any details that will he
 
 ## Known Issues
 
-* The mssql extension is currently not supported on Ubuntu 17.04 since .Net Core 1.0 is not supported on this distro.  We're tracking a fix for this in https://github.com/Microsoft/vscode-mssql/issues/718.
-
 * The mssql extension process may crash due to a bug in the product. It requires to restart VS Code to recover. Before restarting VS Code, please save your files.
 
 * Installation Prerequisites: this extension requires the user to install some components needed by .Net Core applications, since this is used for connectivity to SQL Server.
 
-    * For Mac OS, see [OpenSSL requirement on macOS]
+    * For macOS, version 10.12 "Sierra" or greater is required for new features such as Integrated Authentication. If you are using "El Capitan" or an earlier version, you will need to meet the [OpenSSL requirement on macOS] and the 1.0 version of the SqlToolsService will be used as this still supports these versions.
 
     * For Windows 8.1, Windows Server 2012 or lower, see [Windows 10 Universal C Runtime requirement]
 
