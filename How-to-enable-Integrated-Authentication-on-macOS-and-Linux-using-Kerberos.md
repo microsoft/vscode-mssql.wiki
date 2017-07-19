@@ -114,7 +114,7 @@ kinit username@DOMAIN.COMPANY.COM
 krbtgt/DOMAIN.COMPANY.COM@ DOMAIN.COMPANY.COM.
 ```
 
-##Step 4: Connect in VSCode
+## Step 4: Connect in VSCode
 
 * Create a new connection profile
 
