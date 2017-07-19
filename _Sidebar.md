@@ -10,7 +10,7 @@
   * [Testing & Debugging](testing-and-debugging)
   * [Code Coverage](code-coverage)
 * [Usage reporting](usage-reporting)
-* [OpenSSL configuration (Mac Only)](https://github.com/Microsoft/vscode-mssql/wiki/OpenSSL-Configuration)
+* [OpenSSL configuration (Mac Only)](https://github.com/Microsoft/vscode-mssql/wiki/OpenSSL-Configuration-macOS-10.11-or-lower-version-only)
 * [Pre-Windows 10 pre-requisite](https://github.com/Microsoft/vscode-mssql/wiki/windows10-universal-c-runtime-requirement)
 * [Troubleshooting](https://github.com/Microsoft/vscode-mssql/wiki/SqlToolsService-Known-Issues)
 * [Operating Systems](https://github.com/Microsoft/vscode-mssql/wiki/operating-systems)
