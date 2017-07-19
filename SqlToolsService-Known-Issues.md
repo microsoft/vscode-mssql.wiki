@@ -23,5 +23,5 @@ Report issues to [Github Issue Tracker] and let us know any details that will he
     * Tracking this with issue https://github.com/Microsoft/vscode-mssql/issues/242
 
 [GitHub Issue Tracker]:https://github.com/Microsoft/vscode-mssql/issues 
-[OpenSSL requirement on macOS]:https://github.com/Microsoft/vscode-mssql/wiki/OpenSSL-Configuration
+[OpenSSL requirement on macOS]:https://github.com/Microsoft/vscode-mssql/wiki/OpenSSL-Configuration-macOS-10.11-or-lower-version-only
 [Windows 10 Universal C Runtime requirement]:https://github.com/Microsoft/vscode-mssql/wiki/windows10-universal-c-runtime-requirement
