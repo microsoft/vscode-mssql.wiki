@@ -1,4 +1,4 @@
-Welcome to **mssql** <sup>preview</sup> for Visual Studio Code! An extension for developing Microsoft SQL Server, Azure SQL databases and data warehouses everywhere with a rich set of functionalities, including:
+Welcome to **mssql** for Visual Studio Code! An extension for developing Microsoft SQL Server, Azure SQL databases and data warehouses everywhere with a rich set of functionalities, including:
 * Connect to Microsoft SQL Server, Azure SQL databases and data warehouses.
 * Create and manage connection profiles and most recently used connections.
 * Write T-SQL script with IntelliSense, T-SQL snippets, syntax colorizations, T-SQL error validations and ```GO``` batch separator.
