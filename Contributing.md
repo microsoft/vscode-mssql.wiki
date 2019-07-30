@@ -66,11 +66,13 @@ To run the tests within Visual Studio Code, change the debug profile to "Launch 
 The package command will package the extension into a Visual Studio extension installer (.vsix file).
 It will also transpile the TypeScript into the out\src and out\test folders.
 
-From the root of the repo:
+From the root of the repo run one of these tasks
 ```bash
-gulp package
+gulp package:offline
+gulp package:online
 ```
-The VSIX package will be created in the root of the repository.
+The offline package will create the VSIX with the service dependencies bundled in for offline install.
+The online package will create the VSIX without the service dependencies - they will be downloaded when the extension is activated.
 
 ## Contribution License Agreement
 In order to contribute, you will need to sign a [Contributor License Agreement](https://cla.microsoft.com/).  All you need to do is to submit a pull request, then the PR will get appropriately labeled (e.g. `cla-required`, `cla-norequired`, `cla-signed`, `cla-already-signed`). If you already signed the agreement we will continue with reviewing the PR, otherwise system will tell you how you can sign the CLA. Once you sign the CLA all future PR's will be labeled as `cla-signed`.
