@@ -75,7 +75,10 @@ Action: `sudo apt-get install krb5-user`
 ```bash 
 sudo apt-get install krb5-user
 ```
-
+PS: you may need to do the following command first:
+```bash 
+sudo apt upgrade
+```
 ## Step 2: Configuring KDC in krb5.conf
 
 Action: Edit the `/etc/krb5.conf` in an editor of your choice. Configure the following keys
