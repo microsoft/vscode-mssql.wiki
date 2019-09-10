@@ -70,10 +70,10 @@ If all goes well and the steps above worked, you should be able to connect succe
 
 ## Step 1: Install krb5-user package
 
-Action: `sudo apt-get krb5-user`
+Action: `sudo apt-get install krb5-user`
 
 ```bash 
-sudo apt-get krb5-user
+sudo apt-get install krb5-user
 ```
 
 ## Step 2: Configuring KDC in krb5.conf
