@@ -83,6 +83,10 @@ This event changes the active grid to the next grid (below) if the results windo
 active window. By default this command is bound to `ctrl+down arrow` on windows and linux
 and `cmd+down arrow` on mac.
 
+`event.focusResultsGrid`
+
+This event changes the focus to the results grid of a query for keyboard navigation.
+
 `event.copySelection`
 
 This event copies the current selection from the current active grid if the results window
