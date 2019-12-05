@@ -34,7 +34,7 @@ Install gulp command line tools. The latest version (3.9.1) may cause problems s
 ```
 From the root of the repo, install all of the build dependencies:
 ```bash
-[sudo] npm install --greedy
+[sudo] yarn
 ```
 
 ### Install the Visual Studio Code Extension Manager (VSCE)
