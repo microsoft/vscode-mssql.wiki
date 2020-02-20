@@ -9,16 +9,16 @@ VS Code itself or through a user preference for the extension.
 
 2. It opens **Default Keyboard Shortcuts** file and **keybindings.json** file.
 
-3. Press **F3** in Default Keyboard Shortcuts file and find a command to customize. For this sample scenario, type **extension.runQuery**.
+3. Press **F3** in Default Keyboard Shortcuts file and find a command to customize. For this sample scenario, type **mssql.runQuery**.
 
-4. Copy extension.runQuery keybinding definition from Default Keyboard Shortcuts file.
+4. Copy mssql.runQuery keybinding definition from Default Keyboard Shortcuts file.
 
 5. Paste to keybindings.json file and change the value for the "key" property to "F5". 
 
    ```javascript
    // Place your key bindings in this file to overwrite the defaults
    [
-      { "key": "F5",           "command": "extension.runQuery",
+      { "key": "F5",           "command": "mssql.runQuery",
                                "when": "editorTextFocus && editorLangId == 'sql'" }
    ]
    ```
@@ -30,23 +30,23 @@ VS Code itself or through a user preference for the extension.
 
 ## mssql extension commands
 
-`extension.runQuery`
+`mssql.runQuery`
 
 This command runs a query for the current active document if that document has a language id
 of `sql`. By default this command is bound to `ctrl+shift+e` on windows and linux and 
 `cmd+shift+c` on mac.
 
-`extension.connect`
+`mssql.connect`
 
 This command connects the current active document to a sql server. By default this command is
 bound to `ctrl+shift+c` on windows and linux and `cmd+shift+c` on mac.
 
-`extension.disconnect`
+`mssql.disconnect`
 
 This command disconnects the current active document. By default this command is bound to
 `ctrl+shift+d` on windows and linux and `cmd+shift+d` on mac.
 
-`extension.chooseDatabase`
+`mssql.chooseDatabase`
 
 This command opens a prompt to change the active database for the current active document. By
 default this command is bound to `ctrl+shift+u` on windows and linux and `cmd+shift+u` on mac.
