@@ -16,11 +16,11 @@ Interested in contributing to the mssql project? There are plenty of ways to con
 
 **Linux**: Install [using package manager](https://nodejs.org/en/download/package-manager/)
 
-From a terminal ensure at least node 6.3.1 and npm 3:
+From a terminal ensure at least node 10.0.0 and npm 6:
 ```bash
 $ node -v && npm -v
-v6.3.1
-3.8.2
+v10.16.3
+6.9.0
 ```
 **Note**: To get npm version 3.8.2, you may need to update npm after installing node.  To do that:
 ```bash
