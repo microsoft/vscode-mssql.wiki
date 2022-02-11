@@ -44,6 +44,26 @@ From the root of the repo, run:
 ```bash
 [sudo] npm install vsce -g
 ```
+## Localization
+To add any strings that you would like to be translated by the team, add strings to the XLF files found in localization\xliff\enu following the string format already found in the files. 
+
+Update the localizedPackage.json.enu.xlf file if you want to add localized strings to package.json and run the build task, this will generate a package.nls.json file (to be merged in as well) where you can refer to specific strings in package.json via this format: 
+```
+%string.key%
+```
+
+Update the constants/localizedConstants.enu.xlf file if you want to add localized strings to any of the code found in the src folder and run the build task, this will generate a localizedConstants.ts file.
+
+To use the strings, make sure the localizedConstants file is imported in the file you want to localize, then you can refer to specific strings by using the format: 
+```
+LocalizedConstants.stringKey
+```
+Strings with parameters will require a utils file import in the same file, and be formatted as:
+```
+utils.formatString(LocalizedConstants.stringKey, parameter1, parameter2);
+```
+
+Push any changes you made to the XLF files as well as the generated package.nls.json file into our branch so that our localization team will translate the strings, these will be merged in by our team once the translated resources have been pushed in.
 
 ## Build
 To build the extension, run the following from the root of the repo:
