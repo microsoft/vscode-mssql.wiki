@@ -47,7 +47,7 @@ From the root of the repo, run:
 ## Localization
 To add any strings that you would like to be translated by the team, add strings to the XLF files found in localization\xliff\enu following the string format already found in the files. 
 
-Update the localizedPackage.json.enu.xlf file if you want to add localized strings to package.json and run the build task, this will generate a package.nls.json file (to be merged in as well) where you can refer to specific strings in package.json via this format: 
+Update the localizedPackage.json.enu.xlf file if you want to add localized strings to package.json and run the build task, this will generate a package.nls.json file where you can refer to specific strings in package.json via this format: 
 ```
 %string.key%
 ```
