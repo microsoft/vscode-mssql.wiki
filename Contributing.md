@@ -63,7 +63,7 @@ Strings with parameters will require a utils file import in the same file, and b
 utils.formatString(LocalizedConstants.stringKey, parameter1, parameter2);
 ```
 
-Push any changes you made to the XLF files as well as the generated package.nls.json file into our branch so that our localization team will translate the strings, these will be merged in by our team once the translated resources have been pushed in.
+Push any changes you made to the XLF files as well as the generated package.nls.json file into our branch so that our localization team will translate the strings, these will be merged in by our team once the translated resources have been generated and pushed in.
 
 ## Build
 To build the extension, run the following from the root of the repo:
