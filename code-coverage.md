@@ -6,7 +6,7 @@ To run inside VSCode, go to the Debug view, and choose `Launch Code Coverage`. T
 * Results View tests, which run from the commandline.
 * Extension tests, which require launching a VSCode instance to run in
 
-After running, we need to combine the coverage reports to be useful: run `gulp cover:combine` to product a report located at `coverage/lcov-report/index.html`
+After running, we need to combine the coverage reports to be useful: run `gulp cover:combine` to produce a report located at `coverage/lcov-report/index.html`
 
 ## Run from the commandline
 Run `gulp cover:jenkins` to do a full code coverage run. This requires all VSCode instances be closed due to test framework limitations.
