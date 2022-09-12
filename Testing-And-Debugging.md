@@ -105,7 +105,7 @@ that repository. Check out instructions in that repository for full information.
 * Results are shown in the Debug Console (`ctrl+shift+y` to view)
 
 #### Breakpoints inside tests
-For some reason, breakpoints inside the product code will only work from tess if you:
+For some reason, breakpoints inside the product code will only work from test if you:
 * Add a breakpoint into the relevant test that call product code
 * Step into product code once. 
 After this, it will work for all product code - it seems that it hooks the `require` command after this but otherwise the source isn't 
@@ -116,8 +116,11 @@ Tests have a 200ms timeout. Therefore if you add a breakpoint, the test will fai
 and re-run the test.
 
 ## Results View / Angular tests
-Currently there is no support for running these tests integrated with debugging in VSCode. Mostly the current process is commaneline-based,
+Currently, there is no support for running these tests integrated with debugging in VSCode. Mostly the current process is command-line-based,
 with some limited support for debugging inside Chrome. 
 
 ## SQL Tools Service Tests
-Debugging is supported in VSCode so long as you have the C# extension installed. Usually this is on a per-test basis
+Debugging is supported in VSCode so long as you have the C# extension installed. Usually, this is on a per-test basis
+
+### Stubbing vscode/azdata/library APIs
+Further information can be found [here](https://github.com/Microsoft/azuredatastudio/blob/main/test/README.md#stubbing-vscodeazdatalibrary-apis).
