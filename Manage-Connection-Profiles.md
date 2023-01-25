@@ -34,6 +34,9 @@ The following table describes the Connection Profile properties.
 | **Save Password?** | Type **Yes** to save the password. Otherwise, type **No** to be prompted for the password each time the Connection Profile is used. |
 | **[Optional] Enter a name for this profile** | The Connection Profile name. For example, you could name the profile **localhost profile**. |
 
+> [!NOTE]
+Encryption is enabled by default, see the [Encryption by default](#encryption-by-default) section below for configuration options available.
+
 > [!TIP] 
 > See the [**Password management**](#password-management) section below for how passwords are stored when **Save Password** is chosen. 
 
@@ -58,7 +61,8 @@ be cleared from the list
             "database": "optionalDbName",
             "user": "MyUserName",
             "password": "",
-            "savePassword": true
+            "savePassword": true,
+            "encrypt": "Mandatory"
         }
     ]
     ```
@@ -77,6 +81,17 @@ Then use IntelliSense by typing `Ctrl+Space` to list the properties and values t
 1. Type **F1**, then select the **MS SQL: Manage Connection Profiles** command and choose **Remove**. 
 2. Select the profile you wish to remove from the profile list. When prompted choose `Yes` to remove the profile.
 3. The selected connection profile and any linked password will be removed from the user settings and credential store.
+
+## Encryption by default
+Encrypt is now set to 'True' (enabled by default) in the ADO.Net driver starting with extension v1.17.0, on all connection profiles. Below are the connection options that apply to encryption behavior on SQL connections, they can be modified as needed.
+
+| Setting | Type | Accepted Values | Description |
+|-----|-----|---------|-----|
+| **encrypt** | Boolean / String <br/><br/><br/> | _Boolean:_ True, False <br/>_String:_ "True" (default) / "Mandatory", "False" / "Optional" | When set to 'True' or 'Mandatory', indicates that TLS encryption will be required for all data sent between the client and server. For enhanced security, we do not recommend setting 'Encrypt' to 'False'. <br/>If server certificates are not configured on client, you may set 'TrustServerCertificate' to 'True' to be able to encrypt connection. The [best practice](https://learn.microsoft.com/sql/relational-databases/security/securing-sql-server.md) is to support a trusted encrypted connection to the server. |
+| **trustServerCertificate** | Boolean | True, False | When set to 'True', indicates that the channel will be encrypted while bypassing walking the certificate chain to validate trust. <br/>When creating a new connection, you will be prompted to set 'Trust Server Certificate' to 'True', if connection fails due to missing TLS server certificate on client machine. You may choose to enable the same, or 'Cancel' and install server certificate if secure encryption with trusted certificate is required. |
+| **hostNameInCertificate** | String | | The host name to use when validating the server certificate for the connection. When not specified, the server name from the Data Source is used for certificate validation. |
+
+Connections to Azure SQL databases are always encrypted, with certificate trust established; hence these properties are not required to be updated for Azure connections.
 
 ## Password management
 If you choose to save the password when connecting to a database, this is stored outside of your user or workspace settings in order to minimize the change that 
