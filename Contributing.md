@@ -31,7 +31,7 @@ v10.16.3
 ```
 
 ### Gulp
-Install gulp command line tools. The latest version (3.9.1) may cause problems so version 1.2.2 is recommended.
+Install gulp command line tools
 ```bash
 [sudo] npm install gulpjs/gulp-cli -g
 ```
@@ -41,7 +41,7 @@ From the root of the repo, install all of the build dependencies:
 ```
 
 ### Install the Visual Studio Code Extension Manager (VSCE)
-Before packaging via gulp, ensure that you have the "vsce" tool installed globally.  Otherwise, the package step will fail.
+Before packaging via gulp, ensure that you have the "vsce" tool installed globally.  Otherwise, the package step will fail. This is not needed if you are just building and/or running tests.
 
 From the root of the repo, run:
 ```bash
