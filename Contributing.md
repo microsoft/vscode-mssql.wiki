@@ -16,7 +16,10 @@ Interested in contributing to the mssql project? There are plenty of ways to con
 
 **Linux**: Install [using package manager](https://nodejs.org/en/download/package-manager/)
 
-From a terminal ensure at least node 10.0.0 and npm 6:
+From a terminal ensure at least :
+* node >=10 and <=18
+* npm >= 6
+
 ```bash
 $ node -v && npm -v
 v10.16.3
