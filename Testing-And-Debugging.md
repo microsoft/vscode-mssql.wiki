@@ -68,9 +68,8 @@ may need to start testing this project. We recommend you primarily debug this by
 To debug, you need to
 * Build your own service and copy to the extension:
   * Follow the instructions at https://github.com/Microsoft/sqltoolsservice/wiki to build the source code for the extension. 
-  * Copy the contents of the `<root>/bin/debug/netcoreapp1.0/<OSVersion>` folder.
-  * Paste these contents into the MSSQL Extensions's `sqltoolsservice/<version>/<OSVersion>` folder.
-    * Note: these are a subset of the DLLs used in the application. However since your dependencies should be the same, this is mostly fine. In the small set of cases where you are making bigger changes, with new SMO dependencies, you'll need to run `dotnet publish`, copy the contents of the publish folder instead, and then copy over the .pdb files to aid in debugging
+  * Follow the instructions at https://github.com/microsoft/vscode-mssql/blob/main/DEVELOPMENT.md
+
 * Launch the mssql extension in debug mode, then attach to the backing service
   * You should have 1 VSCode open with the vscode-mssql extension code ready for launch, and another VSCode or Visual Studio instance with the sqltoolsservice code ready to be debugged. We will first launch the extension, then attach the sqltoolsservice instance to the backing executable.
   * Go to the debug tab in VSCode and click `Launch Extension` to launch an instance of VSCode with the extension ready for use
