@@ -100,12 +100,13 @@ that repository. Check out instructions in that repository for full information.
 
 ### Testing Extension inside VSCode
 1. [Build the project](https://github.com/microsoft/vscode-mssql/wiki/contributing#building-and-running)
-2. Install the recommended testing extensions from [`extensions.json`](https://github.com/microsoft/vscode-mssql/blob/main/.vscode/extensions.json).
-    * Namely, you'll need `ms-vscode.extension-test-runner` for the unit tests (mostly written in Mocha) and `ms-playwright.playwright` for the end-to-end/UX tests.
-    * You'll know you've done the first two steps correctly if VS Code's Test Explorer is discovering both sets of tests:
-    ![image](https://github.com/user-attachments/assets/ba7e6996-bf06-4c1b-bf48-364da03da910)
+2. Install the recommended testing extensions from [`extensions.json`](https://github.com/microsoft/vscode-mssql/blob/main/.vscode/extensions.json).  Namely, you'll need:
+    * `ms-vscode.extension-test-runner` for the unit tests (mostly written in Mocha)
+    * `ms-playwright.playwright` for the end-to-end/UX tests
+3. You'll know you've done the first two steps correctly if VS Code's Test Explorer is discovering both sets of tests:
+  ![image](https://github.com/user-attachments/assets/ba7e6996-bf06-4c1b-bf48-364da03da910)
  
-3. Right-click on a test (or collection of tests) to either run or debug it.  If you select debug, this should successfully hit breakpoints both in the tests and the product code.
+4. Right-click on a test (or collection of tests) to either run or debug it.  If you select debug, this should successfully hit breakpoints both in the tests and the product code.
 
 #### Test timeout failures if breakpoints are used
 Some tests have timeouts, which can result in failures if you're debugging using breakpoints.  Disable timeouts on the test to give yourself time to debug with breakpoints, but remember to revert the timeout and breakpoints and verify that the test still passes.
