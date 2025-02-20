@@ -99,22 +99,18 @@ that repository. Check out instructions in that repository for full information.
 ## Test in VSCode
 
 ### Testing Extension inside VSCode
-* Build the project
-* Go to the debug section, and choose the `Launch Tests` option
-* Results are shown in the Debug Console (`ctrl+shift+y` to view)
+1. [Build the project](https://github.com/microsoft/vscode-mssql/wiki/contributing#building-and-running)
+2. Install the recommended testing extensions from [`extensions.json`](https://github.com/microsoft/vscode-mssql/blob/main/.vscode/extensions.json).
+    * Namely, you'll need `ms-vscode.extension-test-runner` for the unit tests (mostly written in Mocha) and `ms-playwright.playwright` for the end-to-end/UX tests.
+    * You'll know you've done the first two steps correctly if VS Code's Test Explorer is discovering both sets of tests:
+    ![image](https://github.com/user-attachments/assets/ba7e6996-bf06-4c1b-bf48-364da03da910)
+ 
+3. Right-click on a test (or collection of tests) to either run or debug it.  If you select debug, this should successfully hit breakpoints both in the tests and the product code.
 
-#### Breakpoints inside tests
-For some reason, breakpoints inside the product code will only work from test if you:
-* Add a breakpoint into the relevant test that call product code
-* Step into product code once. 
-After this, it will work for all product code - it seems that it hooks the `require` command after this but otherwise the source isn't 
-instrumented for breakpoints.
+#### Test timeout failures if breakpoints are used
+Some tests have timeouts, which can result in failures if you're debugging using breakpoints.  Disable timeouts on the test to give yourself time to debug with breakpoints, but remember to revert the timeout and breakpoints and verify that the test still passes.
 
-#### Test failures if breakpoints are used
-Tests have a 200ms timeout. Therefore if you add a breakpoint, the test will fail. To verify the test passes again, remove the breakpoint
-and re-run the test.
-
-## Results View / Angular tests
+## Legacy Results View / Angular tests
 Currently, there is no support for running these tests integrated with debugging in VSCode. Mostly the current process is command-line-based,
 with some limited support for debugging inside Chrome. 
 
