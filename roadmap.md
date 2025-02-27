@@ -1,0 +1,185 @@
+<img src="https://raw.githubusercontent.com/microsoft/vscode-mssql/main/images/extensionIcon.png" alt="MSSQL Extension Icon" style="float: right; width: 120px; height: 120px;">
+
+# Roadmap
+
+## Overview
+
+The [**MSSQL Extension for Visual Studio Code**](aka.ms/vscode-mssql) is designed to empower developers by providing a seamless and modern database development experience. Our goal is to make SQL development more productive and intuitive by integrating essential features such as schema management, query execution, and AI-powered assistance.
+
+Our strategy revolves around three key areas:
+
+1. **Developer productivity** – Streamlining workflows, improving UI/UX, and reducing friction in database interactions.
+
+1. **Seamless development from local to cloud** – Enabling developers to start locally in VS Code using local database containers or Dev Containers while ensuring a smooth transition to cloud environments with CI/CD support and cloud-native deployments.
+
+1. **AI-powered assistance** – Leveraging GitHub Copilot and AI-based suggestions to simplify SQL writing, schema management, and automation of repetitive tasks.
+
+## Feature roadmap
+
+The MSSQL extension roadmap provides visibility into our plans for the **first half of 2025 (H1-2025)**. Unlike a blank slate approach, this roadmap builds upon our previous work and direct feedback from developers across multiple platforms, including GitHub issues, Stack Overflow discussions, LinkedIn, Twitter, and face-to-face engagements.
+
+We encourage developers to **[contribute ideas](https://github.com/microsoft/vscode-mssql/discussions), [report bugs](https://aka.ms/vscode-mssql-bug), and [suggest new features](https://aka.ms/vscode-mssql-feature-request)** to shape the future of the extension.
+
+> [!NOTE]  
+> We continuously adjust priorities based on community feedback, technical feasibility, and developer needs.
+
+### Values
+
+- Prioritize quality, performance, and ease of use to help developers stay productive.  
+
+- Enable smooth transitions between local and cloud-based SQL development environments.  
+
+- Leverage GitHub Copilot to simplify query generation, schema design, and database workflows.  
+
+- Actively listen to developer feedback and continuously evolve the extension based on real-world use cases.
+
+### Annotations
+
+The following annotations provide insight into the status of each feature in our roadmap.
+
+| Symbol | Status | Description |
+|--------|--------|-------------|
+| ⬜ | Work Not Started | The feature is planned but has not yet been worked on. |
+| 🏃 | Ongoing Work | The feature is actively being developed and will be released soon. |
+| ✅ | Work Completed | The feature has been fully implemented and is available. |
+| 💪 | Stretch Goal | A feature we aim to deliver, but its timeline depends on priorities and resources. |
+| 🔴 | Missing Link | A dependency or blocker preventing progress on a feature. |  
+
+We update these statuses regularly to reflect the latest progress on the MSSQL extension for VS Code.
+
+## Feature Roadmap
+
+### **[Release milestone: November 2024 – v1.26](https://github.com/microsoft/vscode-mssql/milestone/41)**
+
+#### UI Enhancements
+
+- ✅ Connection Dialog – Public Preview
+- ✅ Object Explorer Filters – Public Preview
+- ✅ Query Results – Public Preview
+- ✅ Execution Plan Visualizer – Public Preview
+- ✅ Table Designer (v1) – Public Preview
+
+---
+
+### **[Release milestone: December 18, 2024 – v1.27](https://github.com/microsoft/vscode-mssql/milestone/42)**
+
+#### Core
+
+- ✅ Connection Dialog, Table Designer, and Query Results Pane improvements
+
+---
+
+### **[Release milestone: January 29, 2025 – v1.28](https://github.com/microsoft/vscode-mssql/milestone/43)**
+
+#### Core
+
+- ✅ SQL Language Variant Detection
+- ✅ Connection Dialog, Table Designer, and Query Results Pane improvements
+
+---
+
+### **[Release milestone: February 26, 2025 – v1.29](https://github.com/microsoft/vscode-mssql/milestone/44)**
+
+#### Core
+
+- ✅ Getting Started Walkthroughs
+- ✅ Miscellaneous bug fixes and improvements
+
+---
+
+### **[Release milestone: March 26, 2025 – v1.30](https://github.com/microsoft/vscode-mssql/milestone/45)**
+
+#### Schema Management
+
+- 🏃 Schema Designer – Private Preview
+
+#### Object Explorer
+
+- ⬜ Context Menu Enhancements – Public Preview
+
+---
+
+### **Release milestone: April 23, 2025 – v1.31**
+
+#### Connectivity
+
+- ⬜ Color-coded Connection Groups – Public Preview
+
+#### Schema Management
+
+- 🏃 Schema Designer – Public Preview
+- 💪 Schema Compare – Public Preview
+
+---
+
+### **Release milestone: May 23, 2025 – v1.32**
+
+#### UI Enhancements 
+
+- 🏃 Connection Dialog – GA
+- 🏃 Object Explorer Filters – GA
+- 🏃 Query Results – GA
+- 🏃 Execution Plan Visualizer – GA
+- 🏃 Table Designer (v1) – GA
+ 
+#### Deployments
+
+- 💪 Local Database Container – Public Preview
+
+---
+
+### **Release milestone: June 25, 2025 – v1.33**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+
+---
+
+### TDB
+
+#### Core
+
+- ⬜ Properties Dialog – Public Preview
+
+#### Schema Management
+
+- ⬜ User Management – Public Preview
+
+#### Deployments
+
+- ⬜ Dev Container Templates – Public Preview
+- ⬜ Cloud Database – Public Preview
+
+#### Developer Tools
+
+- ⬜ Data API Builder – Public Preview
+
+#### Export/Import
+
+- ⬜ Flat File Import – Public Preview
+- ⬜ DACPAC Export/Import – Public Preview
+
+## Contribute
+
+We actively encourage **developers and the community** to help shape the future of the MSSQL extension by sharing feedback, reporting bugs, and suggesting new features. Your contributions drive improvements, and we welcome your input through the following channels:
+
+- **[Contribute ideas](https://github.com/microsoft/vscode-mssql/discussions)** – Share feedback and discuss potential improvements.  
+
+- **[Report bugs](https://aka.ms/vscode-mssql-bug)** – Help us identify and fix issues.  
+
+- **[Suggest new features](https://aka.ms/vscode-mssql-feature-request)** – Propose enhancements and new capabilities.  
+
+**Join the discussion on**:
+
+  - [GitHub discussions](https://github.com/microsoft/vscode-mssql/discussions) – Engage with the community and share ideas.
+  
+  - [Stack Overflow](https://stackoverflow.com/questions/tagged/visual-studio-code) – Ask and answer community questions.
+  
+  - [LinkedIn](https://www.linkedin.com/showcase/vs-code) – Follow updates and engage in conversations.
+  
+  - [Twitter/X](https://x.com/AzureSQL) – Get the latest news and feature announcements.
+
+For an overview of our **ongoing and upcoming work**, refer to the **[Feature Roadmap](#feature-roadmap)** section.
+
+Your feedback is invaluable in ensuring the extension continues to evolve in a way that benefits developers. 🚀
