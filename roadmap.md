@@ -1,18 +1,17 @@
-<img src="https://raw.githubusercontent.com/microsoft/vscode-mssql/main/images/extensionIcon.png" alt="MSSQL Extension Icon" style="float: right; width: 120px; height: 120px;">
-
 # Roadmap
 
 ## Overview
 
 The [**MSSQL Extension for Visual Studio Code**](aka.ms/vscode-mssql) is designed to empower developers by providing a seamless and modern database development experience. Our goal is to make SQL development more productive and intuitive by integrating essential features such as schema management, query execution, and AI-powered assistance.
 
+> [!NOTE]  
+> While our primary focus is on developers, we recognize that database work often encompasses more than just development tasks. The extension delivers a developer-first experience while offering the flexibility needed by those who maintain and manage database environments as part of their responsibilities.
+
 Our strategy revolves around three key areas:
 
 1. **Developer productivity** – Streamlining workflows, improving UI/UX, and reducing friction in database interactions.
 
 1. **Seamless development from local to cloud** – Enabling developers to start locally in VS Code using local database containers or Dev Containers while ensuring a smooth transition to cloud environments with CI/CD support and cloud-native deployments.
-
-1. **AI-powered assistance** – Leveraging GitHub Copilot and AI-based suggestions to simplify SQL writing, schema management, and automation of repetitive tasks.
 
 ## Feature roadmap
 
@@ -28,8 +27,6 @@ We encourage developers to **[contribute ideas](https://github.com/microsoft/vsc
 - Prioritize quality, performance, and ease of use to help developers stay productive.  
 
 - Enable smooth transitions between local and cloud-based SQL development environments.  
-
-- Leverage GitHub Copilot to simplify query generation, schema design, and database workflows.  
 
 - Actively listen to developer feedback and continuously evolve the extension based on real-world use cases.
 
@@ -121,7 +118,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - 🏃 Query Results – GA
 - 🏃 Execution Plan Visualizer – GA
 - 🏃 Table Designer (v1) – GA
- 
+
 #### Deployments
 
 - 💪 Local Database Container – Public Preview
@@ -136,30 +133,37 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### TDB
+### TBD
 
 #### Core
 
-- ⬜ Properties Dialog – Public Preview
+- ⬜ Properties Dialog
 
 #### Schema Management
 
-- ⬜ User Management – Public Preview
+- ⬜ User Management
 
 #### Deployments
 
-- ⬜ Dev Container Templates – Public Preview
-- ⬜ Cloud Database – Public Preview
+- ⬜ Dev Container Templates
+- ⬜ Cloud Database deployment
 
 #### Developer Tools
 
-- ⬜ Data API Builder – Public Preview
+- ⬜ Data API Builder
 
 #### Export/Import
 
-- ⬜ Flat File Import – Public Preview
-- ⬜ DACPAC Export/Import – Public Preview
+- ⬜ Flat File Import
+- ⬜ DACPAC Export/Import
 
+---
+
+## Looking for Other Features?  
+
+We understand that some users may be looking for features like: SQL Agent, SQL Profiler, Backup and Restore, or Notebooks. These features are **not currently planned** for the MSSQL extension.  
+
+---
 ## Contribute
 
 We actively encourage **developers and the community** to help shape the future of the MSSQL extension by sharing feedback, reporting bugs, and suggesting new features. Your contributions drive improvements, and we welcome your input through the following channels:
@@ -170,7 +174,7 @@ We actively encourage **developers and the community** to help shape the future 
 
 - **[Suggest new features](https://aka.ms/vscode-mssql-feature-request)** – Propose enhancements and new capabilities.  
 
-**Join the discussion on**:
+**Join the discussion through**:
 
   - [GitHub discussions](https://github.com/microsoft/vscode-mssql/discussions) – Engage with the community and share ideas.
   
