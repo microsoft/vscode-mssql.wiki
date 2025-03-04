@@ -5,7 +5,7 @@
 The [**MSSQL Extension for Visual Studio Code**](aka.ms/vscode-mssql) is designed to empower developers by providing a seamless and modern database development experience. Our goal is to make SQL development more productive and intuitive by integrating essential features such as schema management, query execution, and AI-powered assistance.
 
 > [!NOTE]  
-> While our primary focus is on developers, we recognize that database work often encompasses more than just development tasks. The extension delivers a developer-first experience while offering the flexibility needed by those who maintain and manage database environments as part of their responsibilities.
+> While our primary focus is on developers, we recognize that database work often encompasses more than just development tasks. The extension delivers a developer-first experience, empowering developers to work seamlessly with databases while supporting essential workflows for modern application development.
 
 Our strategy revolves around three key areas:
 
@@ -161,7 +161,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ## Looking for Other Features?  
 
-We understand that some users may be looking for features like: SQL Agent, SQL Profiler, Backup and Restore, or Notebooks. These features are **not currently planned** for the MSSQL extension.  
+We understand that some users may be looking for features like: SQL Agent, SQL Profiler, Backup and Restore, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
+
+However, we would love to hear your ideas! Visit the [Contribute](#contribute) section to share your feedback and help shape the future of the extension. 
 
 ---
 ## Contribute
