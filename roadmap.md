@@ -10,7 +10,6 @@ The [**MSSQL Extension for Visual Studio Code**](aka.ms/vscode-mssql) is designe
 Our strategy revolves around three key areas:
 
 1. **Developer productivity** – Streamlining workflows, improving UI/UX, and reducing friction in database interactions.
-
 1. **Seamless development from local to cloud** – Enabling developers to start locally in VS Code using local database containers or Dev Containers while ensuring a smooth transition to cloud environments with CI/CD support and cloud-native deployments.
 1. **Schema Management & API-Driven Development** – Expanding schema design capabilities and enabling modern API-driven workflows to make database access seamless for application developers.
 
