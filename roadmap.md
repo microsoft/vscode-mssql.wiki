@@ -90,10 +90,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - 🏃 Schema Designer – Private Preview
 
-#### Object Explorer
-
-- ⬜ Context Menu Enhancements – Public Preview
-
 ---
 
 ### **Release milestone: April 23, 2025 – v1.31**
@@ -130,6 +126,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
+
+#### Object Explorer
+
+- ⬜ Context Menu Enhancements – Public Preview
 
 ---
 
