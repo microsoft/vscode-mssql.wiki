@@ -139,6 +139,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Properties Dialog
 
+#### Object Explorer
+
+- ⬜ Table Explorer (Preview + Edit data)
+
 #### Schema Management
 
 - ⬜ User Management
@@ -146,11 +150,12 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Deployments
 
 - ⬜ Dev Container Templates
-- ⬜ Cloud Database deployment
+- ⬜ Cloud Database deployment (Azure SQL Database / SQL database in Fabric)
 
 #### Developer Tools
 
 - ⬜ Data API Builder
+- ⬜ Azure SQL bindings for Azure Functions
 
 #### Export/Import
 
