@@ -96,7 +96,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
--  Bug Fixes / Enhancements
+- 🏃 Bug Fixes / Enhancements
 
 #### Schema Management
 
