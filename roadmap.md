@@ -88,7 +88,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
-- 🏃 Schema Designer – Private Preview
+- ✅ Schema Designer – Private Preview
 
 ---
 
