@@ -94,14 +94,14 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ### **Release milestone: April 23, 2025 – v1.31**
 
-#### Connectivity
+#### Core
 
-- ⬜ Color-coded Connection Groups – Public Preview
+-  Bug Fixes / Enhancements
 
 #### Schema Management
 
 - 🏃 Schema Designer – Public Preview
-- 💪 Schema Compare – Public Preview
+- 🏃 Schema Compare – Public Preview
 
 ---
 
@@ -117,7 +117,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Deployments
 
-- 💪 Local Database Container – Public Preview
+- 💪 Local SQL Server database container – Public Preview
 
 ---
 
@@ -130,6 +130,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Object Explorer
 
 - ⬜ Context Menu Enhancements – Public Preview
+- ⬜ Table Explorer (Preview + Edit data)
+
+#### Connectivity  
+
+- ⬜ Color-coded Connection Groups – Public Preview 
 
 ---
 
@@ -139,18 +144,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Properties Dialog
 
-#### Object Explorer
-
-- ⬜ Table Explorer (Preview + Edit data)
-
 #### Schema Management
 
 - ⬜ User Management
+- ⬜ Schema Designer – GA
+- ⬜ Schema Compare – GA
 
 #### Deployments
 
 - ⬜ Dev Container Templates
-- ⬜ Cloud Database deployment (Azure SQL Database / SQL database in Fabric)
+- ⬜ Cloud Database deployment (SQL database in Fabric / Azure SQL Database)
 
 #### Developer Tools
 
