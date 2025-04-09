@@ -92,7 +92,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **Release milestone: April 23, 2025 – v1.31**
+### **Release milestone: April 30, 2025 – v1.31**
 
 #### Core
 
