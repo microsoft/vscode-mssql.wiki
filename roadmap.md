@@ -115,10 +115,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - 🏃 Execution Plan Visualizer – GA
 - 🏃 Table Designer (v1) – GA
 
-#### Deployments
-
-- 💪 Local SQL Server database container – Public Preview
-
 ---
 
 ### **Release milestone: June 25, 2025 – v1.33**
@@ -135,6 +131,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Connectivity  
 
 - ⬜ Color-coded Connection Groups – Public Preview 
+
+#### Deployments
+
+- 💪 Local SQL Server database container – Public Preview
 
 ---
 
