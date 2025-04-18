@@ -92,7 +92,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **Release milestone: April 30, 2025 – v1.31**
+### **[Release milestone: April 30, 2025 – v1.31](https://github.com/microsoft/vscode-mssql/milestone/47)**
 
 #### Core
 
@@ -100,7 +100,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
-- 🏃 Schema Designer – Public Preview
 - 🏃 Schema Compare – Public Preview
 
 ---
@@ -114,6 +113,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - 🏃 Query Results – GA
 - 🏃 Execution Plan Visualizer – GA
 - 🏃 Table Designer (v1) – GA
+
+#### Schema Management
+
+- 🏃 Schema Designer – Public Preview
+- 🏃 Schema Compare – Public Preview
 
 ---
 
