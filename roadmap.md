@@ -118,7 +118,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Schema Management
 
 - 🏃 Schema Designer – Public Preview
-- 🏃 Schema Compare – Public Preview
 
 ---
 
