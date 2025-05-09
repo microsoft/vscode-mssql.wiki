@@ -96,12 +96,12 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
-- 🏃 GitHub Copilot - Private Preview ([sign up here](https://aka.ms/vscode-mssql-copilot-preview))
+- ✅ Bug Fixes / Enhancements
+- ✅ GitHub Copilot - Private Preview ([sign up here](https://aka.ms/vscode-mssql-copilot-preview))
 
 #### Schema Management
 
-- 🏃 Schema Compare – Public Preview
+- ✅ Schema Compare – Public Preview
 
 ---
 
