@@ -86,10 +86,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ### **[Release milestone: March 31, 2025 – v1.30](https://github.com/microsoft/vscode-mssql/milestone/45)**
 
-#### Schema Management
-
-- ✅ Schema Designer – Private Preview
-
 ---
 
 ### **[Release milestone: April 30, 2025 – v1.31](https://github.com/microsoft/vscode-mssql/milestone/47)**
@@ -101,6 +97,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
+- ✅ Schema Designer – Private Preview
 - ✅ Schema Compare – Public Preview
 
 ---
