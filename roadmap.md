@@ -157,6 +157,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Schema Compare – GA
 - ⬜ Schema Designer – GA
 
+#### Deployments
+
+- ⬜ Local SQL Server database container – GA
+
 ---
 
 ### **[Release milestone: August 13, 2025 – v1.35](https://github.com/microsoft/vscode-mssql/milestone/51)**
