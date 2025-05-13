@@ -102,7 +102,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **[Release milestone: May 23, 2025 – v1.32](github.com/microsoft/vscode-mssql/milestone/48)**
+### **[Release milestone: May 21, 2025 – v1.32](https://github.com/microsoft/vscode-mssql/milestone/48)**
 
 #### UI Enhancements 
 
@@ -118,7 +118,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **[Release milestone: June 25, 2025 – v1.33](github.com/microsoft/vscode-mssql/milestone/49)**
+### **[Release milestone: June 11, 2025 – v1.33](https://github.com/microsoft/vscode-mssql/milestone/49)**
 
 #### Core
 
@@ -126,16 +126,63 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Object Explorer
 
-- ⬜ Context Menu Enhancements – Public Preview
-- ⬜ Table Explorer (Preview + Edit data)
+- ⬜ Context Menu Enhancements (Scripting options, new features)
+
+#### Deployments
+
+- ⬜ Local SQL Server database container – Public Preview
+
+---
+
+### **[Release milestone: July 16, 2025 – v1.34](https://github.com/microsoft/vscode-mssql/milestone/50)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
 
 #### Connectivity  
 
 - ⬜ Color-coded Connection Groups – Public Preview 
 
+#### Schema Management
+
+- ⬜ Schema Compare – GA
+- ⬜ Schema Designer – GA
+
+---
+
+### **[Release milestone: August 13, 2025 – v1.35](https://github.com/microsoft/vscode-mssql/milestone/51)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+
+#### Connectivity  
+
+- ⬜ Fabric connectivity (Fabric browse) - Public Preview
+
 #### Deployments
 
-- 💪 Local SQL Server database container – Public Preview
+- ⬜ Cloud Database deployment (Azure SQL Database) - Public Preview
+
+#### Export/Import
+- ⬜ DACPAC Export/Import
+
+---
+
+### **[Release milestone: September 17, 2025 – v1.36](https://github.com/microsoft/vscode-mssql/milestone/52)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+
+#### Object Explorer
+
+- ⬜ Table Explorer (Preview + Edit data)
+
+#### Deployments
+
+- ⬜ Cloud Database deployment (SQL database in Fabric) - Public Preview
 
 ---
 
@@ -143,27 +190,20 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Properties Dialog
+- ⬜ Database Properties Dialog
 
 #### Schema Management
 
 - ⬜ User Management
-- ⬜ Schema Designer – GA
-- ⬜ Schema Compare – GA
-
-#### Deployments
-
-- ⬜ Dev Container Templates
-- ⬜ Cloud Database deployment (SQL database in Fabric / Azure SQL Database)
 
 #### Developer Tools
 
 - ⬜ Data API Builder
+- ⬜ Dev Container Templates
 
 #### Export/Import
 
 - ⬜ Flat File Import
-- ⬜ DACPAC Export/Import
 
 ---
 
