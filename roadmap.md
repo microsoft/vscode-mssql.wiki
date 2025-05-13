@@ -86,6 +86,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ### **[Release milestone: March 31, 2025 – v1.30](https://github.com/microsoft/vscode-mssql/milestone/45)**
 
+#### Core
+
+- ✅ Bug Fixes / Enhancements
+
 #### Schema Management
 
 - ✅ Schema Compare – Private Preview
