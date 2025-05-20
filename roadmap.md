@@ -114,15 +114,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### UI Enhancements 
 
-- 🏃 Connection Dialog – GA
-- 🏃 Object Explorer Filters – GA
-- 🏃 Query Results – GA
-- 🏃 Execution Plan Visualizer – GA
-- 🏃 Table Designer (v1) – GA
+- ✅ Connection Dialog – GA
+- ✅ Object Explorer Filters – GA
+- ✅ Query Results – GA
+- ✅ Execution Plan Visualizer – GA
+- ✅ Table Designer (v1) – GA
 
 #### Schema Management
 
-- 🏃 Schema Designer – Public Preview
+- ✅ Schema Designer – Public Preview
 
 ---
 
