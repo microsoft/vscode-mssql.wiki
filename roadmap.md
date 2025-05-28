@@ -101,7 +101,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ✅ Bug Fixes / Enhancements
-- ✅ GitHub Copilot - Private Preview ([sign up here](https://aka.ms/vscode-mssql-copilot-preview))
+- ✅ GitHub Copilot - Private Preview
 
 #### Schema Management
 
@@ -124,21 +124,31 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ✅ Schema Designer – Public Preview
 
+#### Core
+
+- ✅ GitHub Copilot - Public Preview
+
 ---
 
-### **[Release milestone: June 11, 2025 – v1.33](https://github.com/microsoft/vscode-mssql/milestone/49)**
+### **[Release milestone: June 18, 2025 – v1.33](https://github.com/microsoft/vscode-mssql/milestone/49)**
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- 🏃 Bug Fixes / Enhancements
+- 🏃 GitHub Copilot - UI enhancements - Public Preview
 
-#### Object Explorer
+#### Connectivity  
 
-- ⬜ Context Menu Enhancements (Scripting options, new features)
+- ⬜ Connection Groups – Public Preview 
+
+#### Schema Management
+
+- 🏃 Schema Designer - Bug fixes - Public Preview
+- 🏃 Schema Compare - Bug fixes - Public Preview
 
 #### Deployments
 
-- ⬜ Local SQL Server database container – Public Preview
+- 🏃 Local SQL Server database container – Public Preview
 
 ---
 
@@ -147,10 +157,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-
-#### Connectivity  
-
-- ⬜ Color-coded Connection Groups – Public Preview 
+- ⬜ Context Menu Enhancements (Scripting options, new features)
 
 #### Schema Management
 
