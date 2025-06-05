@@ -135,11 +135,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - 🏃 Bug Fixes / Enhancements
-- 🏃 GitHub Copilot - UI enhancements - Public Preview
+- 🏃 GitHub Copilot - Agent tools - Public Preview
 
 #### Connectivity  
 
-- ⬜ Connection Groups – Public Preview 
+- 🏃 Connection Groups – Public Preview 
 
 #### Schema Management
 
