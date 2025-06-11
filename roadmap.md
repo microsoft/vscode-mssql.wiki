@@ -164,9 +164,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Schema Compare – GA
 - ⬜ Schema Designer – GA
 
-#### Deployments
-
-- ⬜ Local SQL Server database container – GA
 
 ---
 
@@ -182,6 +179,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Deployments
 
+- ⬜ Local SQL Server database container – GA
 - ⬜ Cloud Database deployment (Azure SQL Database) - Public Preview
 
 #### Export/Import
