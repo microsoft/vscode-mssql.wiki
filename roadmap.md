@@ -182,7 +182,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Deployments
 
 - ⬜ Local SQL Server Container – GA
-- ⬜ Azure SQL Database provisioning - Public Preview
+- ⬜ Azure SQL Database (provisioning) - Public Preview
 
 #### GitHub Copilot
 
@@ -205,7 +205,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Deployments
 
-- ⬜ SQL database in Fabric provisioning - Public Preview
+- ⬜ SQL database in Fabric (provisioning) - Public Preview
 
 #### Export/Import
 
