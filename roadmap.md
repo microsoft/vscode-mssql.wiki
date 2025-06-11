@@ -201,7 +201,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 
 #### GitHub Copilot
-- ⬜ GitHub Copilot chat integration - Public Preview
+- ⬜ GitHub Copilot chat integration - GA
 
 #### Deployments
 
