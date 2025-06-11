@@ -124,9 +124,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ✅ Schema Designer – Public Preview
 
-#### Core
+#### GitHub Copilot
 
-- ✅ GitHub Copilot - Public Preview
+- ✅ GitHub Copilot chat integration - Public Preview
 
 ---
 
@@ -135,7 +135,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - 🏃 Bug Fixes / Enhancements
-- 🏃 GitHub Copilot - Agent tools - Public Preview
 
 #### Connectivity  
 
@@ -146,9 +145,13 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - 🏃 Schema Designer - Bug fixes - Public Preview
 - 🏃 Schema Compare - Bug fixes - Public Preview
 
+#### GitHub Copilot
+
+- 🏃 Agent tools - Public Preview
+
 #### Deployments
 
-- 🏃 Local SQL Server database container – Public Preview
+- 🏃 Local SQL Server Container – Public Preview
 
 ---
 
@@ -164,7 +167,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Schema Compare – GA
 - ⬜ Schema Designer – GA
 
-
 ---
 
 ### **[Release milestone: August 13, 2025 – v1.35](https://github.com/microsoft/vscode-mssql/milestone/51)**
@@ -179,11 +181,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Deployments
 
-- ⬜ Local SQL Server database container – GA
-- ⬜ Cloud Database deployment (Azure SQL Database) - Public Preview
+- ⬜ Local SQL Server Container – GA
+- ⬜ Azure SQL Database provisioning - Public Preview
 
-#### Export/Import
-- ⬜ DACPAC Export/Import
+#### GitHub Copilot
+
+- ⬜ Schema Designer integration - Public Preview
+
+#### Object Explorer
+
+- ⬜ Table Explorer (Preview + Edit data)
 
 ---
 
@@ -193,13 +200,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 
-#### Object Explorer
-
-- ⬜ Table Explorer (Preview + Edit data)
+#### GitHub Copilot
+- ⬜ GitHub Copilot chat integration - Public Preview
 
 #### Deployments
 
-- ⬜ Cloud Database deployment (SQL database in Fabric) - Public Preview
+- ⬜ SQL database in Fabric provisioning - Public Preview
+
+#### Export/Import
+
+- ⬜ DACPAC Export/Import
 
 ---
 
