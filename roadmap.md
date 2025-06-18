@@ -134,24 +134,24 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 
 #### Connectivity  
 
-- 🏃 Connection Groups – Public Preview 
+- ✅ Connection Groups – Public Preview 
 
 #### Schema Management
 
-- 🏃 Schema Designer - Bug fixes - Public Preview
-- 🏃 Schema Compare - Bug fixes - Public Preview
+- ✅ Schema Designer - Bug fixes - Public Preview
+- ✅ Schema Compare - Bug fixes - Public Preview
 
 #### GitHub Copilot
 
-- 🏃 Agent tools - Public Preview
+- ✅ Agent tools - Public Preview
 
 #### Deployments
 
-- 🏃 Local SQL Server Container – Public Preview
+- ✅ Local SQL Server Container – Public Preview
 
 ---
 
@@ -160,12 +160,17 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ⬜ Context Menu Enhancements (Scripting options, new features)
+- 💪 Context Menu Enhancements (Scripting options, new features)
 
 #### Schema Management
 
 - ⬜ Schema Compare – GA
 - ⬜ Schema Designer – GA
+
+#### GitHub Copilot
+
+- 🏃 Agent Tools Enhancements - Public Preview
+- 🏃 Slash commands / Chat variables - Public Preview
 
 ---
 
@@ -201,7 +206,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 
 #### GitHub Copilot
-- ⬜ GitHub Copilot chat integration - GA
+- ⬜ Query Optimization Reports - Public Preview
 
 #### Deployments
 
