@@ -237,6 +237,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Data API Builder
 - ⬜ Dev Container Templates
+- ⬜ SQL Bindings for Azure Functions
 
 #### Export/Import
 
