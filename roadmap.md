@@ -126,7 +126,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- ✅ GitHub Copilot chat integration - Public Preview
+- ✅ Chat integration - Public Preview
 
 ---
 
@@ -147,7 +147,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- ✅ Agent tools - Public Preview
+- ✅ Agent tools
 
 #### Deployments
 
@@ -169,8 +169,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- 🏃 Agent Tools Enhancements - Public Preview
-- 🏃 Slash commands / Chat variables - Public Preview
+- 🏃 Agent Tools Enhancements
+- 🏃 Slash commands / Chat variables
 
 ---
 
@@ -191,7 +191,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- ⬜ Schema Designer integration - Public Preview
+- ⬜ Schema Designer integration
+- ⬜ Query Debugger
 
 #### Object Explorer
 
@@ -206,7 +207,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 
 #### GitHub Copilot
-- ⬜ Query Optimization Reports - Public Preview
+- ⬜ Query Optimization Reports
 
 #### Deployments
 
@@ -227,6 +228,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Schema Management
 
 - ⬜ User Management
+
+#### GitHub Copilot
+- ⬜ Query Building
+- ⬜ Chat integration - GA
 
 #### Developer Tools
 
