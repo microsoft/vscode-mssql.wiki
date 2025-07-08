@@ -160,7 +160,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 💪 Context Menu Enhancements (Scripting options, new features)
 
 #### GitHub Copilot
 
@@ -174,6 +173,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
+- ⬜ Context Menu Enhancements (Scripting options, new features)
 
 #### Connectivity  
 
