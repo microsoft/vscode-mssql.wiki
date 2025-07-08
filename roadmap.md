@@ -162,11 +162,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - 💪 Context Menu Enhancements (Scripting options, new features)
 
-#### Schema Management
-
-- ⬜ Schema Compare – GA
-- ⬜ Schema Designer – GA
-
 #### GitHub Copilot
 
 - 🏃 Agent Tools Enhancements
@@ -183,6 +178,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Connectivity  
 
 - ⬜ Fabric connectivity (Fabric browse) - Public Preview
+
+#### Schema Management
+
+- ⬜ Schema Compare – GA
+- ⬜ Schema Designer – GA
 
 #### Deployments
 
