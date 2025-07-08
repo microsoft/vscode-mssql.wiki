@@ -173,11 +173,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ⬜ Context Menu Enhancements (Scripting options, new features)
-
-#### Connectivity  
-
-- ⬜ Fabric connectivity (Fabric browse) - Public Preview
 
 #### Schema Management
 
@@ -206,12 +201,13 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 
+#### Fabric integration  
+
+- ⬜ Connectivity (Browse) - Public Preview
+- ⬜ Database provisioning - Public Preview
+
 #### GitHub Copilot
 - ⬜ Query Optimization Reports
-
-#### Deployments
-
-- ⬜ SQL database in Fabric (provisioning) - Public Preview
 
 #### Export/Import
 
@@ -223,6 +219,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
+- ⬜ Context Menu Enhancements (Scripting options, new features)
 - ⬜ Database Properties Dialog
 
 #### Schema Management
