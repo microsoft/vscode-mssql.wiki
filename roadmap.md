@@ -181,6 +181,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Deployments
 
 - ⬜ Local SQL Server Container – GA
+- ⬜ Azure SQL Database provisioning - Public Preview
 
 #### Object Explorer
 
