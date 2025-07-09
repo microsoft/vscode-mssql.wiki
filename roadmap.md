@@ -159,7 +159,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- 🏃 Bug Fixes / Enhancements
 
 #### GitHub Copilot
 
@@ -181,11 +181,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Deployments
 
 - ⬜ Local SQL Server Container – GA
-- ⬜ Azure SQL Database provisioning - Public Preview
+- 💪 Azure SQL Database provisioning - Public Preview
 
 #### Object Explorer
 
-- ⬜ Table Explorer (Preview + Edit data)
+- 💪 Table Explorer (Preview + Edit data)
 
 ---
 
@@ -202,21 +202,24 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- 🏃 Slash commands / Chat variables
-
-#### Export/Import
-
-- ⬜ DACPAC Export/Import
+- 💪 Slash commands / Chat variables
 
 ---
 
-### **Release milestone: October, 2025 – v1.37**
+### **Release milestone: October 22, 2025 – v1.37**
 
 #### Core
 
+- ⬜ Bug Fixes / Enhancements
+
+#### Export/Import
+
+- 💪 DACPAC Export/Import
+- 💪 Flat File Import
+
 ---
 
-### **Release milestone: November, 2025 – v1.38**
+### **Release milestone: November 19, 2025 – v1.38**
 
 #### GitHub Copilot
 
@@ -243,13 +246,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Developer Tools
 
-- ⬜ Data API Builder
-- ⬜ Dev Container Templates
-- ⬜ SQL Bindings for Azure Functions
-
-#### Export/Import
-
-- ⬜ Flat File Import
+- ⬜ Data API builder
+- ⬜ Azure SQL bindings for Azure Functions
+- ⬜ Fabric User data functions
+- ⬜ Dev Container templates
 
 ---
 
