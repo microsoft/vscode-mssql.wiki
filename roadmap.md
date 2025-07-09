@@ -164,7 +164,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### GitHub Copilot
 
 - 🏃 Agent Tools Enhancements
-- 🏃 Slash commands / Chat variables
 
 ---
 
@@ -202,7 +201,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Database provisioning - Public Preview
 
 #### GitHub Copilot
-- ⬜ Query Optimization Reports
+
+- 🏃 Slash commands / Chat variables
 
 #### Export/Import
 
@@ -237,8 +237,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ User Management
 
 #### GitHub Copilot
-- ⬜ Query Building
+- ⬜ Query Optimization Reports
 - ⬜ Chat integration - GA
+
 
 #### Developer Tools
 
