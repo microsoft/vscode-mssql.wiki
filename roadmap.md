@@ -184,11 +184,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Local SQL Server Container – GA
 - ⬜ Azure SQL Database (provisioning) - Public Preview
 
-#### GitHub Copilot
-
-- ⬜ Schema Designer integration
-- ⬜ Query Debugger
-
 #### Object Explorer
 
 - ⬜ Table Explorer (Preview + Edit data)
@@ -212,6 +207,21 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Export/Import
 
 - ⬜ DACPAC Export/Import
+
+---
+
+### **Release milestone: October, 2025 – v1.37**
+
+#### Core
+
+---
+
+### **Release milestone: November, 2025 – v1.38**
+
+#### GitHub Copilot
+
+- ⬜ Schema Designer integration
+- ⬜ Query Debugger
 
 ---
 
