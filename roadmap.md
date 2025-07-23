@@ -270,7 +270,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ## Looking for Other Features?  
 
-We understand that some users may be looking for features like: SQL Agent, SQL Profiler, Backup and Restore, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
+We understand that some users may be looking for features like: SQL Agent, SQL Profiler, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
 
 However, we would love to hear your ideas! Visit the [Contribute](#contribute) section to share your feedback and help shape the future of the extension. 
 
