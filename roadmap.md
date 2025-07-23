@@ -179,12 +179,12 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
-- ⬜ Schema Compare – GA
-- ⬜ Schema Designer – GA
+- 🏃 Schema Compare – GA
+- 🏃 Schema Designer – GA
 
 #### Deployments
 
-- ⬜ Local SQL Server Container – GA
+- 🏃 Local SQL Server Container – GA
 - 💪 Azure SQL Database provisioning - Public Preview
 
 ---
@@ -198,7 +198,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Fabric integration
 
 - ⬜ Connectivity (Browse) - Public Preview
-- ⬜ Database provisioning - Public Preview
+- ⬜ SQL database in Fabric provisioning - Public Preview
 
 #### GitHub Copilot
 
@@ -219,6 +219,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
+- ⬜ AzureGov support
 
 #### Export/Import
 
@@ -228,8 +229,14 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ### **[Release milestone: November 17, 2025 – v1.38](https://github.com/microsoft/vscode-mssql/milestone/55)**
 
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- ⬜ Import connections from ADS
+
 #### GitHub Copilot
 
+- ⬜ Chat integration - GA
 - ⬜ Schema Designer integration
 - ⬜ Query Debugger
 
@@ -241,7 +248,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Context Menu Enhancements (Scripting options, new features)
 - ⬜ Database Properties Dialog
-- ⬜ Import connections from ADS
 
 #### Schema Management
 
@@ -250,7 +256,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 - ⬜ Query Optimization Reports
-- ⬜ Chat integration - GA
 
 
 #### Developer Tools
