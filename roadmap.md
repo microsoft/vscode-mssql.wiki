@@ -138,7 +138,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Connectivity  
 
-- ✅ Connection Groups – Public Preview 
+- ✅ Connection Groups
 
 #### Schema Management
 
@@ -159,11 +159,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
+
+#### Connectivity  
+
+- ✅ Color-code connections
 
 #### GitHub Copilot
 
-- 🏃 Agent Tools Enhancements
+- ✅ Agent Tools Enhancements
 
 ---
 
@@ -183,10 +187,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Local SQL Server Container – GA
 - 💪 Azure SQL Database provisioning - Public Preview
 
-#### Object Explorer
-
-- 💪 Table Explorer (Preview + Edit data)
-
 ---
 
 ### **[Release milestone: September 15, 2025 – v1.36](https://github.com/microsoft/vscode-mssql/milestone/52)**
@@ -195,7 +195,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 
-#### Fabric integration  
+#### Fabric integration
 
 - ⬜ Connectivity (Browse) - Public Preview
 - ⬜ Database provisioning - Public Preview
@@ -203,6 +203,14 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### GitHub Copilot
 
 - 💪 Slash commands / Chat variables
+
+#### Object Explorer
+
+- 💪 Table Explorer (Preview + Edit data) - Public Preview
+
+#### Export/Import
+
+- 💪 Flat File Import
 
 ---
 
@@ -214,8 +222,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Export/Import
 
-- 💪 DACPAC Export/Import
-- 💪 Flat File Import
+- 💪 DACPAC import/export
 
 ---
 
@@ -234,10 +241,12 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Context Menu Enhancements (Scripting options, new features)
 - ⬜ Database Properties Dialog
+- ⬜ Import connections from ADS
 
 #### Schema Management
 
 - ⬜ User Management
+- ⬜ Object Scripting
 
 #### GitHub Copilot
 - ⬜ Query Optimization Reports
