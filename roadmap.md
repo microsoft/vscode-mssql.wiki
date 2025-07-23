@@ -248,6 +248,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Context Menu Enhancements (Scripting options, new features)
 - ⬜ Database Properties Dialog
+- ⬜ Backup / Restore database
 
 #### Schema Management
 
