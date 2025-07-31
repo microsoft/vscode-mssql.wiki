@@ -175,7 +175,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- 🏃 Bug Fixes / Enhancements
 
 #### Schema Management
 
@@ -185,7 +185,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Deployments
 
 - 🏃 Local SQL Server Container – GA
-- 💪 Azure SQL Database provisioning - Public Preview
 
 ---
 
@@ -197,8 +196,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Fabric integration
 
-- ⬜ Connectivity (Browse) - Public Preview
-- ⬜ SQL database in Fabric provisioning - Public Preview
+- 🏃 Connectivity (Browse) - Public Preview
+- 🏃 SQL database in Fabric provisioning - Public Preview
 
 #### GitHub Copilot
 
@@ -207,10 +206,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Object Explorer
 
 - 💪 Table Explorer (Preview + Edit data) - Public Preview
-
-#### Export/Import
-
-- 💪 Flat File Import
 
 ---
 
@@ -224,6 +219,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Export/Import
 
 - 💪 DACPAC import/export
+- 💪 Flat File Import
 
 ---
 
@@ -232,13 +228,17 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ⬜ Import connections from ADS
+- 💪 Import connections from ADS
+
+#### Deployments
+
+- ⬜ Azure SQL Database provisioning - Public Preview
 
 #### GitHub Copilot
 
 - ⬜ Chat integration - GA
 - ⬜ Schema Designer integration
-- ⬜ Query Debugger
+- ⬜ Query Results integration
 
 ---
 
@@ -247,7 +247,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Context Menu Enhancements (Scripting options, new features)
-- ⬜ Database Properties Dialog
+- ⬜ Server / Database Properties Dialog
 - ⬜ Backup / Restore database
 
 #### Schema Management
@@ -258,11 +258,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### GitHub Copilot
 - ⬜ Query Optimization Reports
 
-
 #### Developer Tools
 
+- ⬜ Azure SQL bindings for Functions
 - ⬜ Data API builder
-- ⬜ Azure SQL bindings for Azure Functions
 - ⬜ Fabric User data functions
 - ⬜ Dev Container templates
 
