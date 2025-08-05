@@ -203,10 +203,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - 💪 Slash commands / Chat variables
 
-#### Object Explorer
-
-- 💪 Table Explorer (Preview + Edit data) - Public Preview
-
 ---
 
 ### **[Release milestone: October 22, 2025 – v1.37](https://github.com/microsoft/vscode-mssql/milestone/54)**
@@ -215,11 +211,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 - ⬜ AzureGov support
-
-#### Export/Import
-
-- 💪 DACPAC import/export
-- 💪 Flat File Import
 
 ---
 
@@ -230,6 +221,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - 💪 Import connections from ADS
 
+#### Object Explorer
+
+- 💪 Table Explorer (Preview + Edit data) - Public Preview
+
 #### Deployments
 
 - ⬜ Azure SQL Database provisioning - Public Preview
@@ -239,6 +234,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Chat integration - GA
 - ⬜ Schema Designer integration
 - ⬜ Query Results integration
+
+#### Export/Import
+
+- 💪 DACPAC import/export
+- 💪 Flat File Import
 
 ---
 
