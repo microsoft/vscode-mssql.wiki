@@ -188,7 +188,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **[Release milestone: September 15, 2025 – v1.36](https://github.com/microsoft/vscode-mssql/milestone/52)**
+### **[Release milestone: September 11, 2025 – v1.36](https://github.com/microsoft/vscode-mssql/milestone/52)**
 
 #### Core
 
