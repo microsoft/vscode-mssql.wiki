@@ -175,16 +175,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 
 #### Schema Management
 
-- 🏃 Schema Compare – GA
-- 🏃 Schema Designer – GA
+- ✅ Schema Compare – GA
+- ✅ Schema Designer – GA
 
 #### Deployments
 
-- 🏃 Local SQL Server Container – GA
+- ✅ Local SQL Server Container – GA
 
 ---
 
