@@ -192,16 +192,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 
 #### Fabric integration
 
-- 🏃 Connectivity (Browse) - Public Preview
-- 🏃 SQL database in Fabric provisioning - Public Preview
+- ✅ Connectivity (Browse) - Public Preview
+- ✅ SQL database in Fabric provisioning - Public Preview
 
 #### GitHub Copilot
 
-- 💪 Slash commands / Chat variables
+- ✅ Slash commands / Chat variables
 
 ---
 
@@ -221,19 +221,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - 💪 Import connections from ADS
 
-#### Object Explorer
-
-- 💪 Table Explorer (Preview + Edit data) - Public Preview
-
-#### Deployments
-
-- ⬜ Azure SQL Database provisioning - Public Preview
-
 #### GitHub Copilot
 
 - ⬜ Chat integration - GA
-- ⬜ Schema Designer integration
-- ⬜ Query Results integration
 
 #### Export/Import
 
@@ -250,12 +240,23 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Server / Database Properties Dialog
 - ⬜ Backup / Restore database
 
+
+#### Object Explorer
+
+- ⬜ Table Explorer (Preview + Edit data) - Public Preview
+
+#### Deployments
+
+- ⬜ Azure SQL Database provisioning - Public Preview
+
 #### Schema Management
 
 - ⬜ User Management
 - ⬜ Object Scripting
 
 #### GitHub Copilot
+- ⬜ Schema Designer integration
+- ⬜ Query Results integration
 - ⬜ Query Optimization Reports
 
 #### Developer Tools
@@ -264,6 +265,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Data API builder
 - ⬜ Fabric User data functions
 - ⬜ Dev Container templates
+
 
 ---
 
