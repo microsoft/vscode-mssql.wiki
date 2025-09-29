@@ -201,7 +201,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### GitHub Copilot
 
-- ✅ Slash commands / Chat variables
+- ✅ Slash commands
 
 ---
 
