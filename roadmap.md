@@ -232,6 +232,19 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
+### **[Release milestone: December 10, 2025 – v1.38](https://github.com/microsoft/vscode-mssql/milestone/56)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- 💪 Import connections from ADS
+
+#### Object explorer
+
+- ⬜ Edit data
+
+---
+
 ### TBD
 
 #### Core
