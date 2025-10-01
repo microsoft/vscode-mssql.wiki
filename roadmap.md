@@ -209,8 +209,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- ⬜ AzureGov support
+- 🏃 Bug Fixes / Enhancements
+- 🏃 AzureGov support
 
 ---
 
@@ -219,7 +219,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 💪 Import connections from ADS
 
 #### GitHub Copilot
 
@@ -227,8 +226,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Export/Import
 
-- 💪 DACPAC import/export
-- 💪 Flat File Import
+- ⬜ DACPAC import/export
+- ⬜ Flat File Import
 
 ---
 
