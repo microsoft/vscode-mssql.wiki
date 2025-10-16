@@ -209,21 +209,21 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **[Release milestone: November 17, 2025 – v1.37](https://github.com/microsoft/vscode-mssql/milestone/55)**
+### **[Release milestone: November 18, 2025 – v1.37](https://github.com/microsoft/vscode-mssql/milestone/55)**
 
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
 - 🏃 AzureGov support
+- ⬜ Edit data
 
 #### GitHub Copilot
 
 - ⬜ Chat integration - GA
 
-#### Export/Import
+#### Schema Management
 
 - ⬜ DACPAC import/export
-- ⬜ Flat File Import
 
 ---
 
@@ -234,20 +234,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - 💪 Import connections from ADS
 
-#### Object explorer
-
-- ⬜ Edit data
-
 ---
 
 ### TBD
 
 #### Core
 
-- ⬜ Context Menu Enhancements (Scripting options, new features)
-- ⬜ Server / Database Properties Dialog
 - ⬜ Backup / Restore database
-
+- ⬜ Server / Database Properties Dialog
+- ⬜ Context Menu Enhancements (Scripting options, new features)
 
 #### Object Explorer
 
@@ -259,6 +254,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
+- ⬜ Flat File Import
 - ⬜ User Management
 - ⬜ Object Scripting
 
@@ -269,11 +265,10 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Developer Tools
 
-- ⬜ Azure SQL bindings for Functions
 - ⬜ Data API builder
-- ⬜ Fabric User data functions
 - ⬜ Dev Container templates
-
+- ⬜ Azure SQL bindings for Functions
+- ⬜ Fabric User data functions
 
 ---
 
