@@ -214,16 +214,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 🏃 AzureGov support
-- ⬜ Edit data
+- ✅ AzureGov support
+- 💪 Edit data
 
 #### GitHub Copilot
 
-- ⬜ Chat integration - GA
+- 🏃 Chat integration - GA
 
 #### Schema Management
 
-- ⬜ DACPAC import/export
+- 💪 DACPAC import/export
 
 ---
 
