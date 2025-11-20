@@ -16,4 +16,5 @@
 * [OpenSSL configuration (Mac Only)](openSSL-configuration-macOS-10.11-or-lower-version-only)
 * [Pre-Windows 10 pre-requisite](windows10-universal-c-runtime-requirement)
 * [Troubleshooting](sqltoolsservice-known-issues)
+* [Collecting logs](Collecting-MSSQL-Logs)
 * [Releases](releases)
