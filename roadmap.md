@@ -244,10 +244,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Server / Database Properties Dialog
 - ⬜ Context Menu Enhancements (Scripting options, new features)
 
-#### Object Explorer
-
-- ⬜ Table Explorer (Preview + Edit data) - Public Preview
-
 #### Deployments
 
 - ⬜ Azure SQL Database provisioning - Public Preview
@@ -256,12 +252,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Flat File Import
 - ⬜ User Management
-- ⬜ Object Scripting
+- ⬜ Object Search + Scripting
 
 #### GitHub Copilot
 - ⬜ Schema Designer integration
 - ⬜ Query Results integration
-- ⬜ Query Optimization Reports
 
 #### Developer Tools
 
