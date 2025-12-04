@@ -213,21 +213,21 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 - ✅ AzureGov support
-- 💪 Edit data
+- ✅ Edit data - Preview (Experimental feature)
 
 #### GitHub Copilot
 
-- 🏃 Chat integration - GA
+- ✅ Chat integration - GA
 
 #### Schema Management
 
-- 💪 DACPAC import/export
+- ✅ DACPAC import/export - Public Preview
 
 ---
 
-### **[Release milestone: December 10, 2025 – v1.38](https://github.com/microsoft/vscode-mssql/milestone/56)**
+### **[Release milestone: December 17, 2025 – v1.38](https://github.com/microsoft/vscode-mssql/milestone/56)**
 
 #### Core
 
