@@ -239,8 +239,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- 💪 Import connections from ADS
+- ⬜ TBD
 
 ---
 
@@ -248,8 +247,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- 💪 Import connections from ADS
+- ⬜ TBD
 
 ---
 
@@ -257,8 +255,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- 💪 Import connections from ADS
+- ⬜ TBD
 
 ---
 
