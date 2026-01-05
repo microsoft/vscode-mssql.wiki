@@ -231,7 +231,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 
 ---
 ### **[Release milestone: January 28, 2026 – v1.39](https://github.com/microsoft/vscode-mssql/milestone/57)**
