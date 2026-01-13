@@ -1,5 +1,18 @@
 # Roadmap
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Feature Roadmap](#feature-roadmap)
+  - [2024](#2024)
+  - [2025](#2025)
+  - [2026](#2026)
+  - [Future Initiatives](#future-initiatives)
+- [Looking for Other Features?](#looking-for-other-features)
+- [Contribute](#contribute)
+
+---
+
 ## Overview
 
 The [**MSSQL Extension for Visual Studio Code**](aka.ms/vscode-mssql) is designed to empower developers by providing a seamless and modern database development experience. Our goal is to make SQL development more productive and intuitive by integrating essential features such as schema management, query execution, and AI-powered assistance.
@@ -15,7 +28,7 @@ Our strategy revolves around three key areas:
 
 ## Feature roadmap
 
-The MSSQL extension roadmap provides visibility into our plans for the **first half of 2025 (H1-2025)**. Unlike a blank slate approach, this roadmap builds upon our previous work and direct feedback from developers across multiple platforms, including GitHub issues, Stack Overflow discussions, LinkedIn, Twitter, and face-to-face engagements.
+The MSSQL extension roadmap provides visibility into our plans. Unlike a blank slate approach, this roadmap builds upon our previous work and direct feedback from developers across multiple platforms, including GitHub issues, Stack Overflow discussions, LinkedIn, Twitter, and face-to-face engagements.
 
 We encourage developers to **[contribute ideas](https://github.com/microsoft/vscode-mssql/discussions), [report bugs](https://aka.ms/vscode-mssql-bug), and [suggest new features](https://aka.ms/vscode-mssql-feature-request)** to shape the future of the extension.
 
@@ -44,7 +57,14 @@ The following annotations provide insight into the status of each feature in our
 
 We update these statuses regularly to reflect the latest progress on the MSSQL extension for VS Code.
 
-## Feature Roadmap
+---
+
+<details open>
+<summary>
+
+## 2024
+
+</summary>
 
 ### **[Release milestone: November 2024 – v1.26](https://github.com/microsoft/vscode-mssql/milestone/41)**
 
@@ -65,6 +85,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ✅ Connection Dialog, Table Designer, and Query Results Pane improvements
 
 ---
+
+</details>
+
+<details open>
+<summary>
+
+## 2025
+
+</summary>
 
 ### **[Release milestone: January 29, 2025 – v1.28](https://github.com/microsoft/vscode-mssql/milestone/43)**
 
@@ -235,13 +264,25 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ✅ Bug Fixes / Enhancements
 
 ---
+
+</details>
+
+<details open>
+<summary>
+
+## 2026
+
+</summary>
+
 ### **[Release milestone: January 28, 2026 – v1.39](https://github.com/microsoft/vscode-mssql/milestone/57)**
 
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Settings, connections, shortcuts, etc.)
-- 💪 Backup / Restore database
+- 🏃 Backup / Restore database
+
+---
 
 ### **[Release milestone: February 27, 2026 – v1.40](https://github.com/microsoft/vscode-mssql/milestone/58)**
 
@@ -254,19 +295,30 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Schema Management
 
 - ⬜ DACPAC import/export - GA
-- 💪 Global Object Search (+ scripting options)
+- ⬜ Global Object Search (+ scripting options)
 - 💪 Flat File Import
 
-### **[Release milestone: March 18, 2025 – v1.41](https://github.com/microsoft/vscode-mssql/milestone/59)**
+---
+
+### **[Release milestone: March 18, 2026 – v1.41](https://github.com/microsoft/vscode-mssql/milestone/59)**
 
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 💪 SQL Profiler (v1)
+- 🏃 SQL Profiler (v1)
 
 ---
 
-### TBD
+</details>
+
+<details open>
+<summary>
+
+## Future Initiatives
+
+</summary>
+
+These features are planned for future releases but don't have specific timelines yet. Priorities may shift based on community feedback and technical feasibility.
 
 #### Deployments
 
@@ -284,6 +336,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Azure SQL bindings for Functions integration
 - ⬜ Fabric User data functions integration
 
+</details>
+
 ---
 
 ## Looking for Other Features?  
@@ -293,6 +347,7 @@ We understand that some users may be looking for features like: SQL Agent, or No
 However, we would love to hear your ideas! Visit the [Contribute](#contribute) section to share your feedback and help shape the future of the extension. 
 
 ---
+
 ## Contribute
 
 We actively encourage **developers and the community** to help shape the future of the MSSQL extension by sharing feedback, reporting bugs, and suggesting new features. Your contributions drive improvements, and we welcome your input through the following channels:
