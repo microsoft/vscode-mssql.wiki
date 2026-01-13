@@ -215,6 +215,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ✅ Bug Fixes / Enhancements
 - ✅ AzureGov support
+- ✅ Change log (In-product announcements)
 - ✅ Edit data - Preview (Experimental feature)
 
 #### GitHub Copilot
