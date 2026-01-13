@@ -243,8 +243,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ✅ ADS Migration toolkit (Settings, connections, shortcuts, etc.)
 - 💪 Backup / Restore database
 
----
-
 ### **[Release milestone: February 27, 2026 – v1.40](https://github.com/microsoft/vscode-mssql/milestone/58)**
 
 #### Core
@@ -259,11 +257,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - 💪 Global Object Search (+ scripting options)
 - 💪 Flat File Import
 
----
-
 ### **[Release milestone: March 18, 2025 – v1.41](https://github.com/microsoft/vscode-mssql/milestone/59)**
-
-#### Core
 
 #### Core
 
