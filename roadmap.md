@@ -239,7 +239,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ✅ Import connections from ADS
+- ✅ ADS Migration toolkit (Settings, connections, shortcuts, etc.)
+- 💪 Backup / Restore database
 
 ---
 
@@ -247,7 +248,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ TBD
+- ⬜ Bug Fixes / Enhancements
+- ⬜ Basic Database Management Dialog (New, rename, drop)
+- ⬜ Context Menu Enhancements (More scripting options, new features)
+
+#### Schema Management
+
+- ⬜ DACPAC import/export - GA
+- 💪 Global Object Search (+ scripting options)
+- 💪 Flat File Import
 
 ---
 
@@ -255,44 +264,36 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ TBD
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- 💪 SQL Profiler (v1)
 
 ---
 
 ### TBD
 
-#### Core
-
-- ⬜ Backup / Restore database
-- ⬜ Server / Database Properties Dialog
-- ⬜ Context Menu Enhancements (Scripting options, new features)
-
 #### Deployments
 
 - ⬜ Azure SQL Database provisioning - Public Preview
 
-#### Schema Management
-
-- ⬜ Flat File Import
-- ⬜ User Management
-- ⬜ Object Search + Scripting
-
 #### GitHub Copilot
 - ⬜ Schema Designer integration
+- ⬜ Application Quickstart
 - ⬜ Query Results integration
 
 #### Developer Tools
 
-- ⬜ Data API builder
-- ⬜ Dev Container templates
-- ⬜ Azure SQL bindings for Functions
-- ⬜ Fabric User data functions
+- ⬜ Data API builder integration
+- ⬜ Dev Container templates integration
+- ⬜ Azure SQL bindings for Functions integration
+- ⬜ Fabric User data functions integration
 
 ---
 
 ## Looking for Other Features?  
 
-We understand that some users may be looking for features like: SQL Agent, SQL Profiler, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
+We understand that some users may be looking for features like: SQL Agent, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
 
 However, we would love to hear your ideas! Visit the [Contribute](#contribute) section to share your feedback and help shape the future of the extension. 
 
