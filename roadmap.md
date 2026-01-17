@@ -281,9 +281,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Connections, connection groups) - Public Preview
-- 🏃 SQL Database Projects publish dialog - Public Preview
 - 🏃 Edit data - Public Preview
 - 🏃 Backup / Restore database
+
+#### Schema Management
+- 🏃 SQL Database Projects publish dialog - Public Preview
 
 ---
 
