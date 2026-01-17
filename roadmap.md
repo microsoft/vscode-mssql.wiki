@@ -296,7 +296,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 - 🏃 ADS Migration toolkit (Settings, key bindings) - Public Preview
-- ⬜ SQL Database Projects publish dialog - GA
 - ⬜ Basic Database Management Dialog (New, rename, drop)
 - ⬜ Context Menu Enhancements (More scripting options, new features)
 
