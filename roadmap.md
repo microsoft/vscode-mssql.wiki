@@ -280,7 +280,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ✅ ADS Migration toolkit (Connections, connection groups) - Public Preview
+- ✅ ADS Migration toolkit (Connections, connection groups)
 - 🏃 Edit data - Public Preview
 - 🏃 Backup / Restore database
 
@@ -295,7 +295,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 🏃 ADS Migration toolkit (Settings, key bindings) - Public Preview
+- 🏃 ADS Migration toolkit (Settings, key bindings)
 - ⬜ Basic Database Management Dialog (New, rename, drop)
 - ⬜ Context Menu Enhancements (More scripting options, new features)
 
