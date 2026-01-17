@@ -245,7 +245,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ✅ Bug Fixes / Enhancements
 - ✅ AzureGov support
 - ✅ Change log (In-product announcements)
-- ✅ Edit data - Preview (Experimental feature)
+- ✅ Edit data - Preview (`Experimental feature`)
 
 #### GitHub Copilot
 
@@ -253,8 +253,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
-- ✅ DACPAC import/export - Preview (Experimental feature)
-- ✅ SQL Database Projects publish dialog - Preview (Experimental feature)
+- ✅ DACPAC import/export - Preview (`Experimental feature`)
+- ✅ SQL Database Projects publish dialog - Preview (`Experimental feature`)
 
 ---
 
@@ -286,6 +286,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 - 🏃 SQL Database Projects publish dialog - Public Preview
+- 🏃 DACPAC import/export - Public Preview
 
 ---
 
@@ -301,6 +302,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
+- ⬜ SQL Database Projects publish dialog - GA
 - ⬜ DACPAC import/export - GA
 - ⬜ Global Object Search (+ scripting options)
 - 💪 Flat File Import
