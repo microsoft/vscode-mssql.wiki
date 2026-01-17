@@ -253,7 +253,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Schema Management
 
-- ✅ DACPAC import/export - Public Preview
+- ✅ DACPAC import/export - Preview (Experimental feature)
+- ✅ SQL Database Projects publish dialog - Preview (Experimental feature)
 
 ---
 
@@ -279,7 +280,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ✅ ADS Migration toolkit (Settings, connections, shortcuts, etc.)
+- ✅ ADS Migration toolkit (Connections, connection groups) - Public Preview
+- 🏃 SQL Database Projects publish dialog - Public Preview
+- 🏃 Edit data - Public Preview
 - 🏃 Backup / Restore database
 
 ---
@@ -289,6 +292,8 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
+- 🏃 ADS Migration toolkit (Settings, key bindings) - Public Preview
+- ⬜ SQL Database Projects publish dialog - GA
 - ⬜ Basic Database Management Dialog (New, rename, drop)
 - ⬜ Context Menu Enhancements (More scripting options, new features)
 
