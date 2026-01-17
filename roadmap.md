@@ -316,6 +316,11 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - 🏃 SQL Profiler (v1)
 
+#### Fabric integration
+
+- ⬜ Connectivity (Browse) - GA
+- ⬜ SQL database in Fabric provisioning - GA
+
 ---
 
 </details>
