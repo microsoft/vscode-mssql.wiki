@@ -282,7 +282,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Connections, connection groups)
 - 🏃 Edit data - Public Preview
-- 🏃 Backup / Restore database
 
 #### Schema Management
 - 🏃 SQL Database Projects publish dialog - Public Preview
@@ -296,6 +295,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 - 🏃 ADS Migration toolkit (Settings, key bindings)
+- 🏃 Backup / Restore database
 - ⬜ Basic Database Management Dialog (New, rename, drop)
 - ⬜ Context Menu Enhancements (More scripting options, new features)
 
