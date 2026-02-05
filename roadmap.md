@@ -279,13 +279,13 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Connections, connection groups)
-- 🏃 Edit data - Public Preview
+- ✅ Edit data - Public Preview
 
 #### Schema Management
-- 🏃 SQL Database Projects publish dialog - Public Preview
-- 🏃 DACPAC import/export - Public Preview
+- ✅ SQL Database Projects publish dialog - Public Preview
+- ✅ DACPAC import/export - Public Preview
 
 ---
 
@@ -295,15 +295,14 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ⬜ Bug Fixes / Enhancements
 - 🏃 ADS Migration toolkit (Settings, key bindings)
-- 🏃 Backup / Restore database
-- ⬜ Basic Database Management Dialog (New, rename, drop)
+- ✅ Backup / Restore database
+- ✅ Basic Database Management Dialog (New, rename, drop)
 - ⬜ Context Menu Enhancements (More scripting options, new features)
 
 #### Schema Management
 
-- ⬜ SQL Database Projects publish dialog - GA
-- ⬜ DACPAC import/export - GA
-- ⬜ Global Object Search (+ scripting options)
+- ✅ SQL Database Projects publish dialog - GA
+- ✅ Global Object Search (+ scripting options)
 - 💪 Flat File Import
 
 ---
@@ -315,6 +314,9 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ⬜ Bug Fixes / Enhancements
 - ⬜  Edit data - GA
 - 🏃 SQL Profiler - Public Preview
+
+#### Schema Management
+- 🏃 DACPAC import/export - GA
 
 #### Fabric integration
 
