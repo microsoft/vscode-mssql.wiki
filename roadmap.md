@@ -339,17 +339,20 @@ These features are planned for future releases but don't have specific timelines
 
 - ⬜ Azure SQL Database provisioning - Public Preview
 
-#### GitHub Copilot
-- ⬜ Schema Designer integration
-- ⬜ Application Quickstart
-- ⬜ Query Results integration
 
 #### Developer Tools
 
-- ⬜ Data API builder integration
+- ⬜ Data API builder designer
 - ⬜ Dev Container templates integration
 - ⬜ Azure SQL bindings for Functions integration
 - ⬜ Fabric User data functions integration
+
+#### GitHub Copilot
+
+- ⬜ Schema Designer integration
+- ⬜ Data API builder designer integration
+- ⬜ Query Results integration
+- ⬜ Query Perfomance and optimization
 
 </details>
 
