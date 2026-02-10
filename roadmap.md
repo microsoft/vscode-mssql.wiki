@@ -293,16 +293,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
+- 🏃 Bug Fixes / Enhancements
 - 🏃 ADS Migration toolkit (Settings, key bindings)
 - ✅ Backup / Restore database
 - ✅ Basic Database Management Dialog (New, rename, drop)
-- ⬜ Context Menu Enhancements (More scripting options, new features)
+- 💪 SQL Profiler - Public Preview
 
 #### Schema Management
 
 - ✅ SQL Database Projects publish dialog - GA
-- ✅ Global Object Search (+ scripting options)
+- ✅ Database Object Search (+ scripting options)
 - 💪 Flat File Import
 
 ---
@@ -312,8 +312,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- ⬜  Edit data - GA
-- 🏃 SQL Profiler - Public Preview
+- ⬜ Edit data - GA
 
 #### Schema Management
 - 🏃 DACPAC import/export - GA
