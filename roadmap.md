@@ -294,16 +294,16 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - 🏃 Bug Fixes / Enhancements
-- 🏃 ADS Migration toolkit (Settings, key bindings)
+- ✅ ADS Migration toolkit (Settings, key bindings)
 - ✅ Backup / Restore database
 - ✅ Basic Database Management Dialog (New, rename, drop)
-- 💪 SQL Profiler - Public Preview
+- ✅ Query Profiler - Public Preview
 
 #### Schema Management
 
 - ✅ SQL Database Projects publish dialog - GA
 - ✅ Database Object Search (+ scripting options)
-- 💪 Flat File Import
+- ✅ Flat File Import
 
 ---
 
