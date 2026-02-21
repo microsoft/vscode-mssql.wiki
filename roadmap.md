@@ -293,7 +293,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
+- ✅ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Settings, key bindings)
 - ✅ Backup / Restore database
 - ✅ Basic Database Management Dialog (New, rename, drop)
@@ -349,10 +349,8 @@ These features are planned for future releases but don't have specific timelines
 
 #### GitHub Copilot
 
-- ⬜ Schema Designer integration
-- ⬜ Data API builder designer integration
 - ⬜ Query Results integration
-- ⬜ Query Perfomance and optimization
+- ⬜ Query Performance and optimization
 
 </details>
 
