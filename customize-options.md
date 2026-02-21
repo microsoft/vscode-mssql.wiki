@@ -1,111 +1,180 @@
 # Customize Extension Options
 
-The mssql extension allows you to customize the extension settings in your VS Code workspace or user settings. All mssql options begin the prefix 'mssql' and are in json format. 
+The MSSQL extension allows you to customize extension settings in your VS Code user or workspace settings. All MSSQL options use the `mssql` prefix and are in JSON format.
 
 ## Access User and Workspace Settings
-To access settings, go to File > Preferences (Code > Preferences on Mac) and choose user or workspace settings. You can place your settings in the settings.json file that opens. Modifying and saving this file will overwrite the default settings.
 
-User settings apply globally to any VS Code instance you open. Workspace settings apply only within a workspace that is opened.
+To access settings, use `Cmd+,` (macOS) or `Ctrl+,` (Windows/Linux) to open the Settings UI. You can also open the `settings.json` file directly via the Command Palette (`Cmd+Shift+P` on macOS, `Ctrl+Shift+P` on Windows/Linux > `Preferences: Open User Settings (JSON)`).
 
-You can learn more about vscode user and workspace settings [here.](https://code.visualstudio.com/Docs/customization/userandworkspace)
+- **User settings** apply globally to any VS Code instance you open.
+- **Workspace settings** apply only to the current workspace and override user settings.
+
+You can learn more about VS Code user and workspace settings [here](https://code.visualstudio.com/docs/getstarted/settings).
+
 ## Extension Options
 
-### Log debug information to console
-When set to true, logs debug output to the VS Code console  
-**Setting** : *mssql.logDebugInfo*  
-**Default Value** : *false*  
-**Example**  
-```json
-    "mssql.logDebugInfo": true
-```
+### General Settings
 
-### Keyboard shortcuts for the results window
-Customize keyboard shortcuts related to the results window. 
-Ctrl represents ctrl on windows/linux and cmd on mac. *Some key combinations might not work with these events because they overlap with shortcuts.*
-You can find out more about customizing shortcuts [here.](https://github.com/Microsoft/vscode-mssql/wiki/customize-shortcuts#other-shortcuts)  
-**Setting** : *mssql.shortcuts*  
-**Default Value** :   
->*event.toggleResultPane - ctrl+alt+r*  
->*event.toggleMessagePane - ctrl+alt+y*  
->*event.prevGrid - ctrl+up*  
->*event.nextGrid - ctrl+down*  
->*event.copySelection - ctrl+c*   
-
-
-**Example**  
-```json
-    "mssql.shortcuts": {
-        "event.toggleResultPane": "ctrl+alt+r",
-        "event.toggleMessagePane": "ctrl+alt+y",
-        "event.prevGrid": "ctrl+up",
-        "event.nextGrid": "ctrl+down",
-        "event.copySelection": "ctrl+c",
-        "event.toggleMagnify": "ctrl+alt+m",
-        "event.selectAll": "ctrl+alt+a",
-        "event.saveAsJSON": "ctrl+alt+j",
-        "event.saveAsCSV": "ctrl+alt+c"
-    }
-```
-### Save results as CSV - include headers
-You can choose to include or exclude column headers in the CSV file with the `includeHeaders` setting.  When set to true, the headers are included in the saved CSV file.  
-**Setting** : *mssql.saveAsCSV*  
-**Default Value** :   
->*includeHeaders - true*  
-
-
-**Example**  
-```json
-    "mssql.saveAsCsv": {
-        "includeHeaders": true
-    }
-```
-
-### Open messages pane by default in the results window
-When set to true, keeps the messages pane open default in the results window.  
-**Setting** : *mssql.messagesDefaultOpen*  
-**Default Value** : *true*  
-**Example**  
-```json
-    "mssql.messagesDefaultOpen": false
-```
-
-
-### Connection settings
-You can find out how to set connection information in your settings [here](https://github.com/Microsoft/vscode-mssql/wiki/manage-connection-profiles#edit-connections-in-the-user-settings-file).
-
-
-### T-SQL IntelliSense settings
-You can turn on or off specific IntelliSense features using the following settings option.
-
-```json
-"mssql.intelliSense.enableIntelliSense": {
-"type": "boolean",
-"default": true,
-"description": "Should IntelliSense be enabled"
-},
-"mssql.intelliSense.enableErrorChecking": {
-"type": "boolean",
-"default": true,
-"description": "Should IntelliSense error checking be enabled"
-},
-"mssql.intelliSense.enableSuggestions": {
-"type": "boolean",
-"default": true,
-"description": "Should IntelliSense suggestions be enabled"
-},
-"mssql.intelliSense.enableQuickInfo": {
-"type": "boolean",
-"default": true,
-"description": "Should IntelliSense quick info be enabled"
-},
-"mssql.intelliSense.lowerCaseSuggestions": {
-"type": "boolean",
-"default": false,
-"description": "Should IntelliSense suggestions be lowercase"
+```javascript
+{
+  "mssql.enableExperimentalFeatures": false,                // Enable experimental features for early testing
+  "mssql.enableRichExperiences": true,                     // Enable rich UI experiences (tables, schema designer)
+  "mssql.logDebugInfo": false,                             // Enable debug logging for troubleshooting
+  "mssql.messagesDefaultOpen": true,                       // Show messages panel by default after query execution
+  "mssql.autoRevealResultsPanel": false,                    // Auto-reveal results panel when switching to an editor with query results (only applies when openQueryResultsInTabByDefault is enabled)
+  "mssql.statusBar.connectionInfoMaxLength": -1,           // Max characters to display in status bar (-1 = unlimited)
+  "mssql.statusBar.enableConnectionColor": true,            // Color-code status bar by connection group
+  "mssql.schemaDesigner.enableExpandCollapseButtons": true, // Show expand/collapse buttons in Schema Designer table nodes when tables have more than 10 columns
+  "mssql.showChangelogOnUpdate": true,                       // Show changelog when extension updates
+  "mssql.ignorePlatformWarning": false                      // Suppress warnings when running on unsupported platforms
 }
 ```
 
-Example to set lower case for the keyword auto-completion
-```json
-"mssql.intelliSense.lowerCaseSuggestions": true
+### Connectivity
+
+```javascript
+{
+  "mssql.maxRecentConnections": 5,                         // Number of recent connections to display (0-50)
+  "mssql.connectionManagement.rememberPasswordsUntilRestart": true,  // Keep passwords in memory until VS Code restarts
+  "mssql.enableConnectionPooling": false,                  // Enable connection pooling for improved performance
+  "mssql.enableSqlAuthenticationProvider": true,           // Enable SQL authentication support
+  "mssql.azureActiveDirectory": "AuthCodeGrant",           // Azure AD auth method: "AuthCodeGrant" or "DeviceCode"
+  "mssql.connections": [],                                  // Connection profiles shown under 'MS SQL: Connect' in the command palette
+  "mssql.connectionGroups": [],                             // Connection group definitions for organizing connections
+  "mssql.selectedAzureSubscriptions": [],                   // Selected Azure subscriptions for browsing and managing servers and databases
+  "mssql.customEnvironment": null                           // Custom Sovereign Cloud configuration for use with the Microsoft Sovereign Cloud auth provider
+}
 ```
+
+See [Manage Connection Profiles](manage-connection-profiles) for details on creating and editing connection profiles.
+
+### Query Formatting
+
+```javascript
+{
+  "mssql.format.alignColumnDefinitionsInColumns": false,   // Align column definitions in CREATE TABLE statements
+  "mssql.format.datatypeCasing": "none",                   // Datatype casing: "none" | "uppercase" | "lowercase"
+  "mssql.format.keywordCasing": "none",                    // SQL keyword casing: "none" | "uppercase" | "lowercase"
+  "mssql.format.placeCommasBeforeNextStatement": false,    // Place commas before next item (procedural style)
+  "mssql.format.placeSelectStatementReferencesOnNewLine": false  // Put SELECT references on new lines
+}
+```
+
+### IntelliSense
+
+```javascript
+{
+  "mssql.intelliSense.enableIntelliSense": true,           // Enable IntelliSense for T-SQL code completion
+  "mssql.intelliSense.enableErrorChecking": true,          // Enable real-time syntax and semantic error checking
+  "mssql.intelliSense.enableSuggestions": true,            // Enable code suggestions and autocompletion
+  "mssql.intelliSense.enableQuickInfo": true               // Show quick info tooltips on hover
+}
+```
+
+### Query Execution
+
+```javascript
+{
+  "mssql.query.displayBitAsNumber": true,                  // Display bit values as 0/1 instead of false/true
+  "mssql.query.preventAutoExecuteScript": false,           // Prevent auto-execution of scripts on file open
+  "mssql.query.maxCharsToStore": 65535,                    // Maximum characters to store per result cell
+  "mssql.query.maxXmlCharsToStore": 2097152,               // Maximum characters for XML data in results
+  "mssql.query.rowCount": 0,                               // SET ROWCOUNT value (0 = unlimited rows returned)
+  "mssql.query.textSize": 2147483647,                       // SET TEXTSIZE for text/ntext columns (bytes)
+  "mssql.query.executionTimeout": 0,                       // Query timeout in seconds (0 = no timeout)
+  "mssql.query.noCount": false,                            // Execute SET NOCOUNT ON (suppresses row count message)
+  "mssql.query.noExec": false,                             // Parse only without executing (SET NOEXEC ON)
+  "mssql.query.showActiveConnectionAsCodeLensSuggestion": true // Show active connection as CodeLens suggestion
+}
+```
+
+### Advanced Query Execution (T-SQL SET Options)
+
+```javascript
+{
+  "mssql.query.parseOnly": false,                          // Parse queries without executing (SET PARSEONLY ON)
+  "mssql.query.arithAbort": true,                          // Terminate query on overflow/divide-by-zero (SET ARITHABORT ON)
+  "mssql.query.statisticsTime": false,                     // Display execution time statistics (SET STATISTICS TIME ON)
+  "mssql.query.statisticsIO": false,                       // Display I/O statistics (SET STATISTICS IO ON)
+  "mssql.query.xactAbortOn": false,                        // Rollback transaction on error (SET XACT_ABORT ON)
+  "mssql.query.transactionIsolationLevel": "READ COMMITTED", // Transaction isolation: "READ COMMITTED" | "READ UNCOMMITTED" | "REPEATABLE READ" | "SERIALIZABLE"
+  "mssql.query.deadlockPriority": "Normal",                // Deadlock priority: "Normal" | "Low"
+  "mssql.query.lockTimeout": -1,                           // Lock timeout in milliseconds (-1 = wait indefinitely)
+  "mssql.query.queryGovernorCostLimit": -1,                // Query governor cost limit (-1 = no limit)
+  "mssql.query.ansiDefaults": false,                       // Enable ANSI defaults (SET ANSI_DEFAULTS ON)
+  "mssql.query.quotedIdentifier": true,                    // Use quoted identifiers (SET QUOTED_IDENTIFIER ON)
+  "mssql.query.ansiNullDefaultOn": true,                   // New columns allow nulls by default (SET ANSI_NULL_DFLT_ON)
+  "mssql.query.implicitTransactions": false,               // Enable implicit transactions (SET IMPLICIT_TRANSACTIONS ON)
+  "mssql.query.cursorCloseOnCommit": false,                // Close cursors on commit (SET CURSOR_CLOSE_ON_COMMIT ON)
+  "mssql.query.ansiPadding": true,                         // ANSI padding for char/varchar (SET ANSI_PADDING ON)
+  "mssql.query.ansiWarnings": true,                        // ANSI warnings for aggregates/nulls (SET ANSI_WARNINGS ON)
+  "mssql.query.ansiNulls": true,                           // ANSI null comparison behavior (SET ANSI_NULLS ON)
+  "mssql.query.alwaysEncryptedParameterization": false     // Enable Always Encrypted parameterization
+}
+```
+
+### Query Results & Grid
+
+```javascript
+{
+  "mssql.openQueryResultsInTabByDefault": false,           // Open query results in a tab instead of side panel
+  "mssql.resultsFontFamily": null,                         // Font family for results grid (null = VS Code default)
+  "mssql.resultsFontSize": null,                           // Font size for results grid in pixels (null = VS Code default)
+  "mssql.defaultQueryResultsViewMode": "Grid",             // Default results view: "Grid" or "Text"
+  "mssql.showBatchTime": false,                            // Show batch execution time in results pane
+  "mssql.resultsGrid.autoSizeColumnsMode": "headersAndData", // Auto-size columns: "headersAndData" | "dataOnly" | "headerOnly" | "off"
+  "mssql.resultsGrid.inMemoryDataProcessingThreshold": 5000, // Rows threshold for in-memory processing
+  "mssql.splitPaneSelection": "next",                      // Focus after split pane: "next" | "current" | "end"
+  "mssql.persistQueryResultTabs": false,                   // Keep result tabs open after closing query file
+  "mssql.copyIncludeHeaders": false,                       // Include column headers when copying results
+  "mssql.copyRemoveNewLine": true,                         // Remove newline characters when copying
+  "mssql.saveAsCsv.includeHeaders": true,                  // Include column headers when saving as CSV
+  "mssql.saveAsCsv.delimiter": ",",                        // CSV delimiter: "," | "\\t" | ";" | "|"
+  "mssql.saveAsCsv.lineSeparator": null,                   // CSV line separator (null = OS default)
+  "mssql.saveAsCsv.textIdentifier": "\"",                  // CSV text identifier/quote character
+  "mssql.saveAsCsv.encoding": "utf-8",                     // CSV encoding: "utf-8" | "utf-16le" | "ascii" etc.
+  "mssql.enableQueryHistoryCapture": true,                 // Automatically capture all executed queries in history
+  "mssql.enableQueryHistoryFeature": true,                 // Enable the Query History feature and UI
+  "mssql.queryHistoryLimit": 20                            // Maximum number of queries to retain in history
+}
+```
+
+### Result View Shortcuts
+
+The `mssql.shortcuts` setting allows you to customize keyboard shortcuts for the query results pane (e.g., navigating between result grids, copying selections, saving results). This setting is configured in `settings.json` as a JSON object.
+
+See [Customize Keyboard Shortcuts](customize-shortcuts#result-view-shortcuts) for the full list of shortcut events, default bindings, and configuration details.
+
+### Object Explorer
+
+```javascript
+{
+  "mssql.objectExplorer.groupBySchema": false,             // Group database objects by schema (tables, views, etc.)
+  "mssql.objectExplorer.collapseConnectionGroupsOnStartup": false,  // Auto-collapse connection groups on extension startup
+  "mssql.objectExplorer.expandTimeout": 45                 // Timeout in seconds for expanding object explorer node children
+}
+```
+
+### Profiler
+
+```javascript
+{
+  "mssql.profiler.eventBufferSize": 10000                   // Max events to keep in memory for the Profiler (1000-100000)
+}
+```
+
+### Diagnostics & Logging
+
+```javascript
+{
+  "mssql.tracingLevel": "Critical",                        // Logging level: "All" | "Off" | "Critical" | "Error" | "Warning" | "Information" | "Verbose"
+  "mssql.piiLogging": false,                               // Include personally identifiable information in log output (use only for troubleshooting)
+  "mssql.logRetentionMinutes": 10080,                      // Log retention period in minutes (10080 = 7 days)
+  "mssql.logFilesRemovalLimit": 100                        // Maximum number of log files to keep before cleanup
+}
+```
+
+## Related Pages
+
+- [Customize Keyboard Shortcuts](customize-shortcuts) — configure command and result view shortcuts
+- [Manage Connection Profiles](manage-connection-profiles) — create, edit, and remove connection profiles

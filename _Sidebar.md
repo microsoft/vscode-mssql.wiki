@@ -1,7 +1,9 @@
 ## Table of Contents
 * [Home](home)
 * [Roadmap](roadmap)
-* [Getting started tutorial](https://learn.microsoft.com/sql/tools/visual-studio-code-extensions/mssql/connect-database-visual-studio-code)
+* [Documentation](https://aka.ms/vscode-mssql-docs)
+* [Demo videos](https://aka.ms/vscode-mssql-demos)
+* [Blog posts](https://aka.ms/vscode-mssql-blogs)
 * [Customize keyboard shortcuts](customize-shortcuts)
 * [Customize extension options](customize-options)
 * [Manage connection profiles](manage-connection-profiles)
@@ -17,4 +19,5 @@
 * [Pre-Windows 10 pre-requisite](windows10-universal-c-runtime-requirement)
 * [Troubleshooting](sqltoolsservice-known-issues)
 * [Collecting logs](Collecting-MSSQL-Logs)
-* [Releases](releases)
+* [Releases](https://github.com/microsoft/vscode-mssql/releases)
+* [Changelog](https://github.com/microsoft/vscode-mssql/blob/main/extensions/mssql/CHANGELOG.md)
