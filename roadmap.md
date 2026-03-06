@@ -349,8 +349,11 @@ These features are planned for future releases but don't have specific timelines
 
 #### GitHub Copilot
 
+- ⬜ Schema Designer integration
+- ⬜ Data API builder integration
 - ⬜ Query Results integration
 - ⬜ Query Performance and optimization
+
 
 </details>
 
