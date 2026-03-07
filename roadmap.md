@@ -335,25 +335,21 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 These features are planned for future releases but don't have specific timelines yet. Priorities may shift based on community feedback and technical feasibility.
 
-#### Deployments
-
-- ⬜ Azure SQL Database provisioning - Public Preview
-
-
-#### Developer Tools
-
-- ⬜ Data API builder designer
-- ⬜ Dev Container templates integration
-- ⬜ Azure SQL bindings for Functions integration
-- ⬜ Fabric User data functions integration
-
 #### GitHub Copilot
-
 - ⬜ Schema Designer integration
 - ⬜ Data API builder integration
 - ⬜ Query Results integration
 - ⬜ Query Performance and optimization
 
+#### Developer Tools
+- ⬜ Azure SQL Database provisioning
+- ⬜ Data API builder
+- ⬜ Dev Container templates integration
+- ⬜ Azure SQL bindings for Functions
+- ⬜ Fabric User data functions
+
+#### Other
+- ⬜ SQL Notebooks
 
 </details>
 
@@ -361,7 +357,7 @@ These features are planned for future releases but don't have specific timelines
 
 ## Looking for Other Features?  
 
-We understand that some users may be looking for features like: SQL Agent, or Notebooks. These features are **not currently planned** for the MSSQL extension. 
+We understand that some users may be looking for features like: SQL Agent. These features are **not currently planned** for the MSSQL extension. 
 
 However, we would love to hear your ideas! Visit the [Contribute](#contribute) section to share your feedback and help shape the future of the extension. 
 
