@@ -311,16 +311,25 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- ⬜ Edit data - GA
+- ✅ Bug Fixes / Enhancements
+- ✅ Edit data - GA
+- ✅ SQL Database projects - Code analysis - GA
+- ✅ SQL Notebooks - Public Preview
 
 #### Schema Management
-- 🏃 DACPAC import/export - GA
+
+- ✅ DACPAC import/export - GA
+- ✅ Data API Designer - Public Preview
+
+#### GitHub Copilot
+
+- ✅ Schema Designer integration - Public Preview
+- ✅ Data API builder integration - Public Preview
 
 #### Fabric integration
 
-- ⬜ Connectivity (Browse) - GA
-- ⬜ SQL database in Fabric provisioning - GA
+- ✅ Connectivity (Browse) - GA
+- ✅ SQL database in Fabric provisioning - GA
 
 ---
 
