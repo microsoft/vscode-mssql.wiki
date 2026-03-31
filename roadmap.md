@@ -345,20 +345,14 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 These features are planned for future releases but don't have specific timelines yet. Priorities may shift based on community feedback and technical feasibility.
 
 #### GitHub Copilot
-- ⬜ Schema Designer integration
-- ⬜ Data API builder integration
 - ⬜ Query Results integration
 - ⬜ Query Performance and optimization
 
 #### Developer Tools
 - ⬜ Azure SQL Database provisioning
-- ⬜ Data API builder
 - ⬜ Dev Container templates integration
 - ⬜ Azure SQL bindings for Functions
 - ⬜ Fabric User data functions
-
-#### Other
-- ⬜ SQL Notebooks
 
 </details>
 
