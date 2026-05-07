@@ -295,15 +295,15 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 - ✅ Bug Fixes / Enhancements
 - ✅ ADS Migration toolkit (Settings, key bindings)
-- ✅ Backup / Restore database
-- ✅ Basic Database Management Dialog (New, rename, drop)
+- ✅ Backup / Restore database - Public Preview
+- ✅ Basic Database Management Dialog (New, rename, drop) - Public Preview
 - ✅ Query Profiler - Public Preview
 
 #### Schema Management
 
 - ✅ SQL Database Projects publish dialog - GA
-- ✅ Database Object Search (+ scripting options)
-- ✅ Flat File Import
+- ✅ Database Object Search (+ scripting options) - Public Preview
+- ✅ Flat File Import - Public Preview
 
 ---
 
@@ -333,6 +333,40 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
+### **[Release milestone: April 22, 2026 – v1.42](https://github.com/microsoft/vscode-mssql/milestone/60)**
+
+#### Core
+
+- ✅ Bug Fixes / Enhancements
+- ✅ Backup / Restore database - GA
+- ✅ Basic Database Management Dialog (New, rename, drop) - GA
+- ✅ Query Profiler - GA
+
+#### Schema Management
+
+- ✅ Database Object Search (+ scripting options) - GA
+- ✅ Flat File Import - GA
+
+---
+
+### **[Release milestone: June 02, 2026 – v1.43](https://github.com/microsoft/vscode-mssql/milestone/62)**
+
+#### Core
+
+- 🏃 Bug Fixes / Enhancements
+- 🏃 SQL Notebooks - GA
+
+#### Azure integration
+
+- 🏃 Azure SQL Database provisioning
+
+GitHub Copilot
+
+- 🏃 Schema Designer integration - GA
+- 🏃 Data API builder integration - GA
+
+---
+
 </details>
 
 <details open>
@@ -349,7 +383,6 @@ These features are planned for future releases but don't have specific timelines
 - ⬜ Query Performance and optimization
 
 #### Developer Tools
-- ⬜ Azure SQL Database provisioning
 - ⬜ Dev Container templates integration
 - ⬜ Azure SQL bindings for Functions
 - ⬜ Fabric User data functions
