@@ -358,7 +358,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 #### Azure integration
 
-- 🏃 Azure SQL Database provisioning
+- 🏃 Azure SQL Database provisioning - Public Preview 
 
 GitHub Copilot
 
