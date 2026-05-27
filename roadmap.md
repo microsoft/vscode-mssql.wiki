@@ -312,7 +312,6 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 #### Core
 
 - ✅ Bug Fixes / Enhancements
-- ✅ Edit data - GA
 - ✅ SQL Database projects - Code analysis - GA
 - ✅ SQL Notebooks - Public Preview
 
