@@ -314,6 +314,7 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 - ✅ Bug Fixes / Enhancements
 - ✅ SQL Database projects - Code analysis - GA
 - ✅ SQL Notebooks - Public Preview
+- ✅ Edit data - GA
 
 #### Schema Management
 
