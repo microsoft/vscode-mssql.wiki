@@ -16,19 +16,13 @@ Interested in contributing to the mssql project? There are plenty of ways to con
 1. [Install Node.js](https://nodejs.org/en/download/package-manager/)
 
 From a shell, ensure at least:
-* node >=18 and <=22
-* npm >= 10
+* node >= 24
+* npm >= 11
 
 ```bash
 $ node -v && npm -v
-v18.19.1
-10.8.2
-```
-
-2. Install Yarn
-
-```
-npm install --global yarn
+v24.16.0
+11.13.0
 ```
 
 ### Building and Running
@@ -37,19 +31,22 @@ npm install --global yarn
 
 ```bash
 # From the repository root:
-yarn
+npm install
 ```
 
 2. Compiling the code
 
 ```bash
 # From the repository root:
-yarn run watch
+npm run build # build all extensions
+npm run build -- --target mssql # build only the MSSQL extension
+
+npm run watch # "watch" mode where it will continually recompile whenever changes are detected
 ```
 
 3. Launch the extension in a new VS Code window
 
-From the "Run and Debug" view in VS Code, run the "Launch Extension" target.
+From the "Run and Debug" view in VS Code, run the "Launch All Extensions" target.
 
 ### Debugging
 
@@ -61,7 +58,8 @@ Tests should be run with changes.  Before you run tests, make sure you have buil
 
 ```bash
 # From the repository root:
-yarn test
+npm run test # run unit tests for all extensions
+npm run test -- --target mssql # run unit tests only for the MSSQL extension
 ```
 To run the tests within Visual Studio Code, change the debug profile to "Launch Tests" and press `F5`.
 
@@ -79,8 +77,12 @@ The `package` command will package the extension into a .vsix file, which can be
 
 ```bash
 # From the repository root:
-yarn package # offline bundle
-yarn gulp package:online # online bundle
+npm run package # bundle all extensions into .vsix files; "online" vsix for the MSSQL extension
+npm run package -- --target mssql # bundle only the MSSQL extension
+
+# Note: MSSQL can either download the necessary .NET files at first launch ("online"), or those files can be packaged into the VSIX ("offline").  "Online" mode is default unless otherwise specified:
+
+npm run package -- --target mssql --offline
 ```
 
 * **Offline bundles** are VSIX packages which includes all the service dependencies bundled in for offline installation.
