@@ -349,21 +349,71 @@ We update these statuses regularly to reflect the latest progress on the MSSQL e
 
 ---
 
-### **[Release milestone: June 02, 2026 – v1.43](https://github.com/microsoft/vscode-mssql/milestone/62)**
+
+### **[Release milestone: June 02, 2026 – v1.44](https://github.com/microsoft/vscode-mssql/milestone/62)**
+
+#### Core
+
+- ✅ Bug Fixes / Enhancements
+- ✅ SQL Notebooks - GA
+
+#### Azure integration
+
+- ✅ Azure SQL Database provisioning - Public Preview 
+
+GitHub Copilot
+
+- ✅ Schema Designer integration - GA
+- ✅ Data API builder integration - GA
+
+---
+
+### **[Release milestone: July 15, 2026 – v1.44](https://github.com/microsoft/vscode-mssql/milestone/63)**
+
+#### Core
+
+- ✅ Bug Fixes / Enhancements
+- ✅ New Results Grid Experience - Public Preview
+
+#### Settings
+
+- ✅ Shortcuts Configuration - Public Preview 
+
+---
+
+### **[Release milestone: August 19, 2026 – v1.45](https://github.com/microsoft/vscode-mssql/milestone/66)**
 
 #### Core
 
 - 🏃 Bug Fixes / Enhancements
-- 🏃 SQL Notebooks - GA
+- 🏃 New Results Grid experience - GA
+
+#### Settings
+
+- 🏃 Shortcuts Configuration - GA 
+- 🏃 New SQL Formatter - Public Preview 
 
 #### Azure integration
 
-- 🏃 Azure SQL Database provisioning - Public Preview 
+- 🏃 Azure SQL Database provisioning - GA
 
-GitHub Copilot
+---
 
-- 🏃 Schema Designer integration - GA
-- 🏃 Data API builder integration - GA
+### **[Release milestone: September 29, 2026 – v1.46](https://github.com/microsoft/vscode-mssql/milestone/67)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- 🏃 Landing page and guided Getting Started flow - Public Preview
+
+#### Settings
+
+- 🏃 New SQL Formatter - GA 
+
+#### Azure integration
+
+- 🏃 Azure SQL Developer provisioning - Preview
+- 🏃 Deploy Local to Azure wizard - Preview
 
 ---
 
@@ -378,14 +428,19 @@ GitHub Copilot
 
 These features are planned for future releases but don't have specific timelines yet. Priorities may shift based on community feedback and technical feasibility.
 
-#### GitHub Copilot
+#### GitHub Copilot & AI
 - ⬜ Query Results integration
-- ⬜ Query Performance and optimization
+- ⬜ Query performance and optimization
+- ⬜ Cloud deployment
+- ⬜ MSSQL agent skills library
 
 #### Developer Tools
 - ⬜ Dev Container templates integration
 - ⬜ Azure SQL bindings for Functions
 - ⬜ Fabric User data functions
+- ⬜ Project Rayfin integration
+- ⬜ Built-in source control
+- ⬜ MSSQL extension for Cursor IDE
 
 </details>
 
