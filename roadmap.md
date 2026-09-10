@@ -385,17 +385,18 @@ GitHub Copilot
 
 #### Core
 
-- 🏃 Bug Fixes / Enhancements
-- 🏃 New Results Grid experience - GA
+- ✅ Bug Fixes / Enhancements
+- ✅ New Results Grid experience - GA
+- ✅ MSSQL extension support in Open VSX (Cursor, VSCodium, Windsurf, etc.)
 
 #### Settings
 
-- 🏃 Shortcuts Configuration - GA 
-- 🏃 New SQL Formatter - Public Preview 
+- ✅ Shortcuts Configuration - GA 
+- ✅ New SQL Formatter - Public Preview 
 
 #### Azure integration
 
-- 🏃 Azure SQL Database provisioning - GA
+- ✅ Azure SQL Database provisioning - GA
 
 ---
 
@@ -410,10 +411,34 @@ GitHub Copilot
 
 - 🏃 New SQL Formatter - GA 
 
+---
+
+### **[Release milestone: October 21, 2026 – v1.47](https://github.com/microsoft/vscode-mssql/milestone/68)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- ⬜ Landing page and guided Getting Started flow - GA
+
+#### GitHub Copilot
+
+- 🏃 Inline Code Completion - Preview
+
+---
+
+### **[Release milestone: November 17, 2026 – v1.48](https://github.com/microsoft/vscode-mssql/milestone/71)**
+
+#### Core
+- ⬜ Bug Fixes / Enhancements
+- ⬜ Performance dashboard — Preview 
+
+#### Application 
+- ⬜ Application QuickStart: GitHub Copilot-guided Cloud Deployment — Preview 
+
 #### Azure integration
 
 - 🏃 Azure SQL Developer provisioning - Preview
-- 🏃 Deploy Local to Azure wizard - Preview
+- 🏃 Local to Cloud Deployment wizard - Preview
 
 ---
 
@@ -431,16 +456,14 @@ These features are planned for future releases but don't have specific timelines
 #### GitHub Copilot & AI
 - ⬜ Query Results integration
 - ⬜ Query performance and optimization
-- ⬜ Cloud deployment
-- ⬜ MSSQL agent skills library
+- ⬜ One-click Microsoft SQL Agent Skills install
 
 #### Developer Tools
-- ⬜ Dev Container templates integration
 - ⬜ Azure SQL bindings for Functions
 - ⬜ Fabric User data functions
-- ⬜ Project Rayfin integration
-- ⬜ Built-in source control
-- ⬜ MSSQL extension for Cursor IDE
+- ⬜ Rayfin/Fabric Apps integration
+- ⬜ RAG Application QuickStart
+- ⬜ Built-in ALM tools (SQL project-based source control & environment promotion)
 
 </details>
 
