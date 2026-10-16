@@ -405,11 +405,11 @@ GitHub Copilot
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
-- 🏃 Landing page and guided Getting Started flow - Public Preview
+- ✅ Landing page and guided Getting Started flow - Public Preview
 
 #### Settings
 
-- 🏃 New SQL Formatter - GA 
+- ✅ New SQL Formatter - GA 
 
 ---
 
@@ -419,10 +419,6 @@ GitHub Copilot
 
 - ⬜ Bug Fixes / Enhancements
 - ⬜ Landing page and guided Getting Started flow - GA
-
-#### GitHub Copilot
-
-- 🏃 Inline Code Completion - Preview
 
 ---
 
@@ -439,6 +435,10 @@ GitHub Copilot
 
 - 🏃 Azure SQL Developer provisioning - Preview
 - 🏃 Local to Cloud Deployment wizard - Preview
+
+#### GitHub Copilot
+
+- 🏃 Inline Code Completion - Preview
 
 ---
 
