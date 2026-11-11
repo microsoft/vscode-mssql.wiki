@@ -429,6 +429,7 @@ GitHub Copilot
 - ⬜ Bug Fixes / Enhancements
 - 🏃 Query Performance dashboard with GitHub Copilot — Preview 
 - 🏃 Multi-Query Results grid — Preview 
+- 🏃 Live query plan — Preview 
 
 #### Application 
 
@@ -446,6 +447,7 @@ GitHub Copilot
 #### Core
 
 - ⬜ Bug Fixes / Enhancements
+- ⬜ Live query plan — GA
 
 #### Azure integration
 
@@ -455,6 +457,20 @@ GitHub Copilot
 #### GitHub Copilot
 
 - ⬜ Inline Code Completion - Preview
+
+---
+### **[Release milestone: January 20, 2026 – v1.50](https://github.com/microsoft/vscode-mssql/milestone)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+- ⬜ Query Performance dashboard with GitHub Copilot — GA
+- ⬜ Multi-query results grid — GA
+
+#### Azure integration
+
+- ⬜ Azure SQL database Hyperscale provisioning - Preview
+- ⬜ Local to Cloud Deployment wizard - Preview - GA
 
 ---
 
