@@ -417,28 +417,44 @@ GitHub Copilot
 
 #### Core
 
-- ⬜ Bug Fixes / Enhancements
-- ⬜ Landing page and guided Getting Started flow - GA
+- ✅ Bug Fixes / Enhancements
+- ✅ Landing page and guided Getting Started flow - GA
 
 ---
 
 ### **[Release milestone: November 17, 2026 – v1.48](https://github.com/microsoft/vscode-mssql/milestone/71)**
 
 #### Core
+
 - ⬜ Bug Fixes / Enhancements
-- ⬜ Performance dashboard — Preview 
+- 🏃 Query Performance dashboard with GitHub Copilot — Preview 
+- 🏃 Multi-Query Results grid — Preview 
 
 #### Application 
-- ⬜ Application QuickStart: GitHub Copilot-guided Cloud Deployment — Preview 
+
+- 🏃 Data API (DAB) Cloud Deployment skills for the Microsoft SQL VS Code Agent Plugin
 
 #### Azure integration
 
-- 🏃 Azure SQL Developer provisioning - Preview
+- 🏃 Azure SQL database container provisioning - Preview
 - 🏃 Local to Cloud Deployment wizard - Preview
+
+---
+
+### **[Release milestone: December 16, 2026 – v1.49](https://github.com/microsoft/vscode-mssql/milestone/74)**
+
+#### Core
+
+- ⬜ Bug Fixes / Enhancements
+
+#### Azure integration
+
+- ⬜ Azure SQL database Hyperscale provisioning - Preview
+- ⬜ Azure SQL database container provisioning - GA
 
 #### GitHub Copilot
 
-- 🏃 Inline Code Completion - Preview
+- ⬜ Inline Code Completion - Preview
 
 ---
 
@@ -454,9 +470,8 @@ GitHub Copilot
 These features are planned for future releases but don't have specific timelines yet. Priorities may shift based on community feedback and technical feasibility.
 
 #### GitHub Copilot & AI
+- ⬜ Database creation and deployment agent tools
 - ⬜ Query Results integration
-- ⬜ Query performance and optimization
-- ⬜ One-click Microsoft SQL Agent Skills install
 
 #### Developer Tools
 - ⬜ Azure SQL bindings for Functions
