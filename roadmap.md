@@ -441,24 +441,6 @@ GitHub Copilot
 - 🏃 Local to Cloud Deployment wizard - Preview
 
 ---
-
-### **[Release milestone: December 16, 2026 – v1.49](https://github.com/microsoft/vscode-mssql/milestone/74)**
-
-#### Core
-
-- ⬜ Bug Fixes / Enhancements
-- ⬜ Live query plan — GA
-
-#### Azure integration
-
-- ⬜ Azure SQL database Hyperscale provisioning - Preview
-- ⬜ Azure SQL database container provisioning - GA
-
-#### GitHub Copilot
-
-- ⬜ Inline Code Completion - Preview
-
----
 ### **[Release milestone: January 20, 2026 – v1.50](https://github.com/microsoft/vscode-mssql/milestone)**
 
 #### Core
@@ -466,10 +448,12 @@ GitHub Copilot
 - ⬜ Bug Fixes / Enhancements
 - ⬜ Query Performance dashboard with GitHub Copilot — GA
 - ⬜ Multi-query results grid — GA
+- ⬜ Live query plan — GA
 
 #### Azure integration
 
 - ⬜ Azure SQL database Hyperscale provisioning - Preview
+- ⬜ Azure SQL database container provisioning - GA
 - ⬜ Local to Cloud Deployment wizard - Preview - GA
 
 ---
